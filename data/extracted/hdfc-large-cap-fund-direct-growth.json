@@ -2,13 +2,13 @@
   "fund_name": "HDFC Large Cap Fund Direct Growth",
   "fund_slug": "hdfc-large-cap-fund-direct-growth",
   "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-  "scraped_at": "2026-11-28T13:57:44.895982",
+  "scraped_at": "2026-11-29T14:00:40.817877",
   "isin": "INF179K01YV8",
   "scheme_code": "119018",
   "nav": 1283.744,
   "nav_date": "27-Nov-2026",
   "aum_cr": 37466.3,
-  "expense_ratio": "0.98",
+  "expense_ratio": "0.99",
   "category": "Equity",
   "sub_category": "Large Cap",
   "benchmark": "NIFTY 100 Total Return Index",
@@ -27,20 +27,20 @@
     "1m": 11.79,
     "3m": 3.17,
     "6m": 7.57,
-    "1y": 1.31,
-    "3y": 10.91,
-    "5y": 12.79,
-    "10y": 13.57,
-    "since_inception": 13.28
+    "1y": 0.21,
+    "3y": 10.53,
+    "5y": 12.56,
+    "10y": 13.46,
+    "since_inception": 13.19
   },
   "returns_sip": {
-    "3m": 77.65,
-    "6m": 31.51,
-    "1y": 13.54,
-    "3y": 6.15,
-    "5y": 11.01,
-    "10y": 13.32,
-    "since_inception": 13.36
+    "3m": 65.08,
+    "6m": 26.67,
+    "1y": 11.39,
+    "3y": 5.47,
+    "5y": 10.59,
+    "10y": 13.12,
+    "since_inception": 13.23
   },
   "stats": {
     "risk": "Very High",
@@ -51,13 +51,13 @@
     "standard_deviation": 14.24,
     "sortino_ratio": 0.32,
     "mean_return": 9.43,
-    "cat_return_1y": 2.21,
-    "cat_return_3y": 12.63,
-    "cat_return_5y": 11.39,
-    "rank_1y": 58,
-    "rank_3y": 50,
-    "rank_5y": 8,
-    "rank_10y": 13
+    "cat_return_1y": 1.41,
+    "cat_return_3y": 12.31,
+    "cat_return_5y": 11.2,
+    "rank_1y": 49,
+    "rank_3y": 42,
+    "rank_5y": 6,
+    "rank_10y": 12
   },
   "holdings": [
     {
@@ -511,40 +511,40 @@
   "peers": [
     {
       "name": "Invesco India Large Cap Fund Direct Growth",
-      "return_1y": 7.62,
-      "return_3y": 16.39,
+      "return_1y": 6.76,
+      "return_3y": 16.15,
       "aum_cr": 1994.91
     },
     {
       "name": "Bandhan Large Cap Fund Direct Growth",
-      "return_1y": 5.08,
-      "return_3y": 15.41,
+      "return_1y": 4.4,
+      "return_3y": 15.13,
       "aum_cr": 2134.77
     },
     {
       "name": "Nippon India Large Cap Fund Direct Growth",
-      "return_1y": 1.76,
-      "return_3y": 13.88,
+      "return_1y": 0.76,
+      "return_3y": 13.53,
       "aum_cr": 52108.86
     },
     {
       "name": "DSP Large Cap Fund Direct Growth",
-      "return_1y": 1.79,
-      "return_3y": 13.67,
+      "return_1y": 0.58,
+      "return_3y": 13.3,
       "aum_cr": 6792.75
     },
     {
       "name": "HDFC Large Cap Fund Direct Growth",
-      "return_1y": 1.31,
-      "return_3y": 10.91,
+      "return_1y": 0.21,
+      "return_3y": 10.53,
       "aum_cr": 37466.3
     }
   ],
   "analysis": {
     "pros": [
-      "Lower expense ratio: 0.98%",
+      "Lower expense ratio: 0.99%",
       "10Y annualised returns higher than category average by 0.3%",
-      "Lower base expense ratio: 0.8%"
+      "Lower base expense ratio: 0.81%"
     ],
     "cons": [
       "Consistently lower annualised returns than category average for the past 1Y, 3Y and 5Y",
@@ -558,15 +558,15 @@
     },
     {
       "question": "What kind of returns does HDFC Large Cap Fund Direct Growth provide?",
-      "answer": "The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.28% since its inception."
+      "answer": "The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.19% since its inception."
     },
     {
       "question": "How much expense ratio is charged by HDFC Large Cap Fund Direct Growth?",
-      "answer": "The term Expense Ratio used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 0.98% as of 28 Nov 2026..."
+      "answer": "The term Expense Ratio used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 0.99% as of 29 Nov 2026..."
     },
     {
       "question": "What is the AUM of HDFC Large Cap Fund Direct Growth?",
-      "answer": "The AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹37,466.30Cr as of 28 Nov 2026."
+      "answer": "The AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹37,466.30Cr as of 29 Nov 2026."
     },
     {
       "question": "How to Redeem HDFC Large Cap Fund Direct Growth?",
