@@ -1,8 +1,8 @@
 {
   "phase": "Phase 1: Web Scraping & Content Extraction",
-  "start_time": "2026-12-05T14:02:22.227719",
-  "end_time": "2026-12-05T14:03:24.927582",
-  "duration_seconds": 62.7,
+  "start_time": "2026-12-06T14:13:14.373729",
+  "end_time": "2026-12-06T14:14:00.343931",
+  "duration_seconds": 46.0,
   "scraping": {
     "total_urls": 5,
     "successful": 5,
@@ -42,7 +42,7 @@
       {
         "fund_name": "HDFC Silver ETF FoF Direct Growth",
         "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth",
-        "raw_text_length": 20558,
+        "raw_text_length": 20559,
         "nav_data": 24.7418,
         "returns_found": 8,
         "holdings_found": 3,
