@@ -2,11 +2,11 @@
   "fund_name": "HDFC Gold ETF Fund of Fund Direct Plan Growth",
   "fund_slug": "hdfc-gold-etf-fund-of-fund-direct-plan-growth",
   "source_url": "https://groww.in/mutual-funds/hdfc-gold-etf-fund-of-fund-direct-plan-growth",
-  "scraped_at": "2026-12-07T16:43:28.770955",
+  "scraped_at": "2026-12-08T16:17:19.632001",
   "isin": "INF179K01VX0",
   "scheme_code": "119132",
-  "nav": 38.7104,
-  "nav_date": "04-Dec-2026",
+  "nav": 39.994,
+  "nav_date": "07-Dec-2026",
   "aum_cr": 11488.11,
   "expense_ratio": "0.2",
   "category": "Commodities",
@@ -22,25 +22,25 @@
   "lock_in": "None",
   "description": "The Scheme seeks to generate capital appreciation by investing in units of HDFC Gold Exchange Traded Fund.",
   "returns_annualised": {
-    "1d": -0.96,
-    "1w": -0.93,
-    "1m": -11.74,
-    "3m": -19.3,
-    "6m": -20.11,
-    "1y": -3.39,
-    "3y": 24.02,
-    "5y": 20.07,
-    "10y": 14.81,
-    "since_inception": 9.41
+    "1d": 3.32,
+    "1w": 3.54,
+    "1m": -8.7,
+    "3m": -15.62,
+    "6m": -17.02,
+    "1y": -0.79,
+    "3y": 25.98,
+    "5y": 20.77,
+    "10y": 15.28,
+    "since_inception": 9.66
   },
   "returns_sip": {
-    "3m": -61.82,
-    "6m": -42.72,
-    "1y": -27.85,
-    "3y": 17.91,
-    "5y": 20.73,
-    "10y": 17.2,
-    "since_inception": 14.13
+    "3m": -41.54,
+    "6m": -31.86,
+    "1y": -21.96,
+    "3y": 20.23,
+    "5y": 22.04,
+    "10y": 17.79,
+    "since_inception": 14.53
   },
   "stats": {
     "risk": "High",
@@ -54,10 +54,10 @@
     "cat_return_1y": -0.86,
     "cat_return_3y": 25.67,
     "cat_return_5y": 21.1,
-    "rank_1y": 19,
-    "rank_3y": 7,
+    "rank_1y": 13,
+    "rank_3y": 8,
     "rank_5y": 6,
-    "rank_10y": 3
+    "rank_10y": 4
   },
   "holdings": [
     {
@@ -190,15 +190,15 @@
     },
     {
       "question": "What kind of returns does HDFC Gold ETF Fund of Fund Direct Plan Growth provide?",
-      "answer": "The HDFC Gold ETF Fund of Fund Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 9.41% since its inception."
+      "answer": "The HDFC Gold ETF Fund of Fund Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 9.66% since its inception."
     },
     {
       "question": "How much expense ratio is charged by HDFC Gold ETF Fund of Fund Direct Plan Growth?",
-      "answer": "The term Expense Ratio used for HDFC Gold ETF Fund of Fund Direct Plan Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth is 0.20% as of 07 Dec 2026..."
+      "answer": "The term Expense Ratio used for HDFC Gold ETF Fund of Fund Direct Plan Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth is 0.20% as of 08 Dec 2026..."
     },
     {
       "question": "What is the AUM of HDFC Gold ETF Fund of Fund Direct Plan Growth?",
-      "answer": "The AUM, short for Assets Under Management of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹11,488.11Cr as of 07 Dec 2026."
+      "answer": "The AUM, short for Assets Under Management of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹11,488.11Cr as of 08 Dec 2026."
     },
     {
       "question": "How to Redeem HDFC Gold ETF Fund of Fund Direct Plan Growth?",
@@ -210,7 +210,7 @@
     },
     {
       "question": "What is the NAV of HDFC Gold ETF Fund of Fund Direct Plan Growth?",
-      "answer": "The NAV of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹38.71 as of 04 Dec 2026."
+      "answer": "The NAV of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹39.99 as of 07 Dec 2026."
     },
     {
       "question": "What is the PE and PB ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth?",
