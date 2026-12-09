@@ -2,11 +2,11 @@
   "fund_name": "HDFC Silver ETF FoF Direct Growth",
   "fund_slug": "hdfc-silver-etf-fof-direct-growth",
   "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth",
-  "scraped_at": "2026-12-08T16:17:19.969470",
+  "scraped_at": "2026-12-09T18:45:05.950325",
   "isin": "INF179KC1DU7",
   "scheme_code": "150737",
-  "nav": 26.0751,
-  "nav_date": "07-Dec-2026",
+  "nav": 25.6245,
+  "nav_date": "09-Dec-2026",
   "aum_cr": 3787.89,
   "expense_ratio": "0.22",
   "category": "Commodities",
@@ -22,21 +22,21 @@
   "lock_in": "None",
   "description": "The scheme is seek to capital appreciation by investing in units of HDFC Silver ETF (HSETF).",
   "returns_annualised": {
-    "1d": 5.39,
-    "1w": 4.13,
-    "1m": -13.5,
-    "3m": -31.32,
-    "6m": -38.01,
-    "1y": -11.74,
-    "3y": 27.0,
-    "since_inception": 26.49
+    "1d": -0.83,
+    "1w": 2.62,
+    "1m": -14.21,
+    "3m": -32.32,
+    "6m": -34.21,
+    "1y": -13.02,
+    "3y": 26.81,
+    "since_inception": 26.21
   },
   "returns_sip": {
-    "3m": -73.81,
-    "6m": -65.68,
-    "1y": -52.18,
-    "3y": 20.51,
-    "since_inception": 22.72
+    "3m": -75.06,
+    "6m": -66.57,
+    "1y": -52.89,
+    "3y": 19.86,
+    "since_inception": 22.26
   },
   "stats": {
     "risk": "Very High",
@@ -50,8 +50,8 @@
     "cat_return_1y": -11.09,
     "cat_return_3y": 25.1,
     "cat_return_5y": null,
-    "rank_1y": 7,
-    "rank_3y": 4,
+    "rank_1y": 9,
+    "rank_3y": 5,
     "rank_5y": null,
     "rank_10y": null
   },
@@ -185,15 +185,15 @@
     },
     {
       "question": "What kind of returns does HDFC Silver ETF FoF Direct Growth provide?",
-      "answer": "The HDFC Silver ETF FoF Direct Growth has been there from 28 Oct 2022 and the average annual returns provided by this fund is 26.49% since its inception."
+      "answer": "The HDFC Silver ETF FoF Direct Growth has been there from 28 Oct 2022 and the average annual returns provided by this fund is 26.21% since its inception."
     },
     {
       "question": "How much expense ratio is charged by HDFC Silver ETF FoF Direct Growth?",
-      "answer": "The term Expense Ratio used for HDFC Silver ETF FoF Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Silver ETF FoF Direct Growth is 0.22% as of 08 Dec 2026..."
+      "answer": "The term Expense Ratio used for HDFC Silver ETF FoF Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Silver ETF FoF Direct Growth is 0.22% as of 09 Dec 2026..."
     },
     {
       "question": "What is the AUM of HDFC Silver ETF FoF Direct Growth?",
-      "answer": "The AUM, short for Assets Under Management of HDFC Silver ETF FoF Direct Growth is ₹3,787.89Cr as of 08 Dec 2026."
+      "answer": "The AUM, short for Assets Under Management of HDFC Silver ETF FoF Direct Growth is ₹3,787.89Cr as of 09 Dec 2026."
     },
     {
       "question": "How to Redeem HDFC Silver ETF FoF Direct Growth?",
@@ -205,7 +205,7 @@
     },
     {
       "question": "What is the NAV of HDFC Silver ETF FoF Direct Growth?",
-      "answer": "The NAV of HDFC Silver ETF FoF Direct Growth is ₹26.08 as of 07 Dec 2026."
+      "answer": "The NAV of HDFC Silver ETF FoF Direct Growth is ₹25.62 as of 09 Dec 2026."
     },
     {
       "question": "What is the PE and PB ratio of HDFC Silver ETF FoF Direct Growth?",
