@@ -1,11 +1,11 @@
 [
   {
-    "content": "Fund: HDFC Small Cap Fund Direct Growth\nCategory: Equity > Small Cap\nNAV: ₹157.902 (as of 09-Dec-2026)\nAUM: ₹38,960.36 Cr\nExpense Ratio: 0.79%\nRisk: Very High (Rating: 2/5)\nMin SIP: ₹100 | Min Lumpsum: ₹100\nExit Load: Exit load of 1% if redeemed within 1 year\nStamp Duty: 0.005% (from July 1st, 2020)\nLock-in: None\nBenchmark: BSE 250 SmallCap Total Return Index\nLaunch Date: 01-Jan-2013\nISIN: INF179KA1RW5",
+    "content": "Fund: HDFC Small Cap Fund Direct Growth\nCategory: Equity > Small Cap\nNAV: ₹156.531 (as of 10-Dec-2026)\nAUM: ₹40,825.89 Cr\nExpense Ratio: 0.79%\nRisk: Very High (Rating: 2/5)\nMin SIP: ₹100 | Min Lumpsum: ₹100\nExit Load: Exit load of 1% if redeemed within 1 year\nStamp Duty: 0.005% (from July 1st, 2020)\nLock-in: None\nBenchmark: BSE 250 SmallCap Total Return Index\nLaunch Date: 01-Jan-2013\nISIN: INF179KA1RW5",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "overview",
       "chunk_type": "overview_card",
       "chunk_index": 0
@@ -17,19 +17,19 @@
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "about_fund",
       "chunk_type": "about",
       "chunk_index": 1
     }
   },
   {
-    "content": "Returns for HDFC Small Cap Fund Direct Growth:\n  1M: | Annualised +3.49%\n  3M: | Annualised -1.93% | SIP XIRR +25.40%\n  6M: | Annualised +4.50% | SIP XIRR +1.00%\n  1Y: | Annualised +1.06% | SIP XIRR +5.34%\n  3Y: | Annualised +7.92% | SIP XIRR +3.17%\n  5Y: | Annualised +14.06% | SIP XIRR +11.57%\n  10Y: | Annualised +17.79% | SIP XIRR +17.20%\n  Since Inception: | Annualised +17.87% | SIP XIRR +17.75%\nVs Category:\n  Category avg 1Y: +12.68%\n  Category avg 3Y: +12.58%\n  Category avg 5Y: +15.71%\nCategory Ranking:\n  Rank 1Y: #47 in Small Cap\n  Rank 3Y: #35 in Small Cap\n  Rank 5Y: #16 in Small Cap\n  Rank 10Y: #7 in Small Cap",
+    "content": "Returns for HDFC Small Cap Fund Direct Growth:\n  1M: | Annualised +2.78%\n  3M: | Annualised -1.24% | SIP XIRR +27.87%\n  6M: | Annualised +3.34% | SIP XIRR +2.17%\n  1Y: | Annualised +0.38% | SIP XIRR +5.89%\n  3Y: | Annualised +8.01% | SIP XIRR +3.34%\n  5Y: | Annualised +13.97% | SIP XIRR +11.66%\n  10Y: | Annualised +17.78% | SIP XIRR +17.24%\n  Since Inception: | Annualised +17.89% | SIP XIRR +17.77%\nVs Category:\n  Category avg 1Y: +12.68%\n  Category avg 3Y: +12.58%\n  Category avg 5Y: +15.71%\nCategory Ranking:\n  Rank 1Y: #48 in Small Cap\n  Rank 3Y: #35 in Small Cap\n  Rank 5Y: #16 in Small Cap\n  Rank 10Y: #7 in Small Cap",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "returns",
       "chunk_type": "returns_table",
       "chunk_index": 2
@@ -41,7 +41,7 @@
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "exit_load_tax",
       "chunk_type": "exit_load_tax",
       "chunk_index": 3
@@ -53,43 +53,43 @@
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "investment_info",
       "chunk_type": "investment_info",
       "chunk_index": 4
     }
   },
   {
-    "content": "Performance & Rankings for HDFC Small Cap Fund Direct Growth\n  1Y: Fund +1.06% | Category avg +12.68%\n  3Y: Fund +7.92% | Category avg +12.58%\n  5Y: Fund +14.06% | Category avg +15.71%\n  Rank 1Y: #47 in Small Cap\n  Rank 3Y: #35 in Small Cap\n  Rank 5Y: #16 in Small Cap\n  Rank 10Y: #7 in Small Cap\nSharpe Ratio: 0.2000\nAlpha: -1.4900\nBeta: 0.7700",
+    "content": "Performance & Rankings for HDFC Small Cap Fund Direct Growth\n  1Y: Fund +0.38% | Category avg +12.68%\n  3Y: Fund +8.01% | Category avg +12.58%\n  5Y: Fund +13.97% | Category avg +15.71%\n  Rank 1Y: #48 in Small Cap\n  Rank 3Y: #35 in Small Cap\n  Rank 5Y: #16 in Small Cap\n  Rank 10Y: #7 in Small Cap\nSharpe Ratio: 0.2000\nAlpha: -1.4900\nBeta: 0.7700",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "performance_ranking",
       "chunk_type": "performance_ranking",
       "chunk_index": 5
     }
   },
   {
-    "content": "Peer Comparison — HDFC Small Cap Fund Direct Growth vs Similar Funds (Small Cap)\n  Fund                                                     1Y       3Y      AUM(Cr)\n  --------------------------------------------------------------------------------\n  Invesco India Small Cap Fund Direct Growth          +28.26%  +21.38%   ₹19,339.55\n  ITI Small Cap Fund Direct Growth                    +28.67%  +20.33%    ₹3,597.03\n  Bandhan Small Cap Fund Direct Growth                +14.55%  +19.83%   ₹35,203.84\n  Quant Small Cap Fund Direct Plan Growth             +15.10%  +12.90%   ₹33,809.27\n  Nippon India Small Cap Fund Direct Growth           +13.49%  +12.10%   ₹82,507.19",
+    "content": "Peer Comparison — HDFC Small Cap Fund Direct Growth vs Similar Funds (Small Cap)\n  Fund                                                     1Y       3Y      AUM(Cr)\n  --------------------------------------------------------------------------------\n  Invesco India Small Cap Fund Direct Growth          +27.27%  +21.47%   ₹19,339.55\n  ITI Small Cap Fund Direct Growth                    +27.95%  +20.39%    ₹3,597.03\n  Bandhan Small Cap Fund Direct Growth                +13.68%  +19.85%   ₹38,707.51\n  Quant Small Cap Fund Direct Plan Growth             +14.62%  +12.97%   ₹35,265.52\n  Nippon India Small Cap Fund Direct Growth           +12.51%  +12.09%   ₹82,507.19",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "peer_comparison",
       "chunk_type": "peer_comparison",
       "chunk_index": 6
     }
   },
   {
-    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Unspecified Sector\n(Portfolio date: 2026-10-30, Total holdings: 90)\n  Repo (Repo) — 9.97%\n  Net Payables (Net Payables) — -0.15%",
+    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Unspecified Sector\n(Portfolio date: 2026-11-29, Total holdings: 90)\n  Repo (Repo) — 8.99%\n  Net Payables (Net Payables) — -0.08%",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "holdings",
       "chunk_type": "holdings_batch",
       "chunk_index": 7,
@@ -97,12 +97,12 @@
     }
   },
   {
-    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Industrials Sector\n(Portfolio date: 2026-10-30, Total holdings: 90)\n  Firstsource Solutions Ltd (Equity) — 4.41%\n  Kalpataru Power Transmission Ltd (Equity) — 1.59%\n  Timken India Ltd (Equity) — 1.29%\n  Power Mech Projects Ltd (Equity) — 1.22%\n  LG Balakrishnan & Brothers Ltd (Equity) — 1.19%\n  Blue Dart Express Ltd (Equity) — 1.11%\n  Voltamp Transformers Ltd (Equity) — 1.07%\n  Tega Industries Ltd (Equity) — 1.01%\n  Transport Corporation Of India Ltd (Equity) — 1.01%\n  NRB Bearings Ltd (Equity) — 0.99%",
+    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Industrials Sector\n(Portfolio date: 2026-11-29, Total holdings: 90)\n  Firstsource Solutions Ltd (Equity) — 4.00%\n  Apar Industries Ltd (Equity) — 1.54%\n  Kalpataru Power Transmission Ltd (Equity) — 1.51%\n  Timken India Ltd (Equity) — 1.34%\n  Power Mech Projects Ltd (Equity) — 1.32%\n  Blue Dart Express Ltd (Equity) — 1.20%\n  NRB Bearings Ltd (Equity) — 0.99%\n  VRL Logistics Ltd (Equity) — 0.97%\n  Voltamp Transformers Ltd (Equity) — 0.96%\n  Tega Industries Ltd (Equity) — 0.91%",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "holdings",
       "chunk_type": "holdings_batch",
       "chunk_index": 8,
@@ -110,12 +110,12 @@
     }
   },
   {
-    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Industrials Sector\n(Portfolio date: 2026-10-30, Total holdings: 90)\n  VRL Logistics Ltd (Equity) — 0.96%\n  SKF India (Industrial) Ltd (Equity) — 0.67%\n  GMM Pfaudler Ltd (Equity) — 0.66%\n  The Anup Engineering Ltd (Equity) — 0.50%\n  Ion Exchange (India) Ltd (Equity) — 0.42%\n  PNC Infratech Ltd (Equity) — 0.42%\n  SKF India Ltd (Equity) — 0.40%\n  Awfis Space Solutions Ltd. (Equity) — 0.40%\n  Gateway Distriparks Ltd (Equity) — 0.37%\n  Vesuvius India Ltd (Equity) — 0.36%",
+    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Industrials Sector\n(Portfolio date: 2026-11-29, Total holdings: 90)\n  Transport Corporation Of India Ltd (Equity) — 0.80%\n  SKF India (Industrial) Ltd (Equity) — 0.68%\n  GMM Pfaudler Ltd (Equity) — 0.68%\n  The Anup Engineering Ltd (Equity) — 0.63%\n  Gateway Distriparks Ltd (Equity) — 0.44%\n  Awfis Space Solutions Ltd. (Equity) — 0.43%\n  PNC Infratech Ltd (Equity) — 0.39%\n  SKF India Ltd (Equity) — 0.39%\n  Gujarat Pipavav Port Ltd (Equity) — 0.37%\n  Vesuvius India Ltd (Equity) — 0.36%",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "holdings",
       "chunk_type": "holdings_batch",
       "chunk_index": 9,
@@ -123,12 +123,12 @@
     }
   },
   {
-    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Industrials Sector\n(Portfolio date: 2026-10-30, Total holdings: 90)\n  Gujarat Pipavav Port Ltd (Equity) — 0.36%\n  G R Infraprojects Ltd (Equity) — 0.29%\n  Kei Industries Ltd (Equity) — 0.29%\n  IFGL Refractories Ltd (Equity) — 0.27%\n  BEML Ltd (Equity) — 0.21%\n  DB Corp Ltd (Equity) — 0.17%\n  Triveni Turbine Ltd (Equity) — 0.15%\n  Finolex Cables Ltd (Equity) — 0.12%\n  TCI Express Ltd (Equity) — 0.06%",
+    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Industrials Sector\n(Portfolio date: 2026-11-29, Total holdings: 90)\n  KEC International Ltd (Equity) — 0.36%\n  Ion Exchange (India) Ltd (Equity) — 0.33%\n  IFGL Refractories Ltd (Equity) — 0.28%\n  Kei Industries Ltd (Equity) — 0.28%\n  G R Infraprojects Ltd (Equity) — 0.27%\n  BEML Ltd (Equity) — 0.24%\n  Triveni Turbine Ltd (Equity) — 0.17%\n  DB Corp Ltd (Equity) — 0.17%\n  Finolex Cables Ltd (Equity) — 0.12%\n  TCI Express Ltd (Equity) — 0.04%",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "holdings",
       "chunk_type": "holdings_batch",
       "chunk_index": 10,
@@ -136,12 +136,12 @@
     }
   },
   {
-    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Healthcare Sector\n(Portfolio date: 2026-10-30, Total holdings: 90)\n  Aster DM Healthcare Ltd (Equity) — 3.45%\n  Krishna Institute Of Medical Sciences Ltd (Equity) — 2.01%\n  Eris Lifesciences Ltd (Equity) — 1.92%\n  Vijaya Diagnostic Centre Ltd (Equity) — 1.71%\n  Fortis Healthcare Ltd (Equity) — 0.87%\n  Unichem Laboratories Ltd (Equity) — 0.62%\n  Jupiter Life Line Hospitals Ltd. (Equity) — 0.29%\n  Paras Healthcare Ltd. (Equity) — 0.26%",
+    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Healthcare Sector\n(Portfolio date: 2026-11-29, Total holdings: 90)\n  Aster DM Healthcare Ltd (Equity) — 3.70%\n  Krishna Institute Of Medical Sciences Ltd (Equity) — 2.13%\n  Eris Lifesciences Ltd (Equity) — 2.07%\n  Vijaya Diagnostic Centre Ltd (Equity) — 1.78%\n  Fortis Healthcare Ltd (Equity) — 0.90%\n  Unichem Laboratories Ltd (Equity) — 0.58%\n  Paras Healthcare Ltd. (Equity) — 0.42%\n  Jupiter Life Line Hospitals Ltd. (Equity) — 0.37%",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "holdings",
       "chunk_type": "holdings_batch",
       "chunk_index": 11,
@@ -149,12 +149,12 @@
     }
   },
   {
-    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Consumer Discretionary Sector\n(Portfolio date: 2026-10-30, Total holdings: 90)\n  Gabriel India Ltd (Equity) — 3.36%\n  PVR Ltd (Equity) — 2.21%\n  Pearl Global Industries Ltd (Equity) — 1.87%\n  Chalet Hotels Ltd (Equity) — 1.64%\n  Suprajit Engineering Ltd (Equity) — 1.44%\n  Aditya Vision Ltd (Equity) — 1.24%\n  Vardhman Textiles Ltd (Equity) — 1.17%\n  Mahindra CIE Automotive Ltd (Equity) — 0.98%\n  Fiem Industries Ltd (Equity) — 0.98%\n  Shoppers Stop Ltd (Equity) — 0.94%",
+    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Consumer Discretionary Sector\n(Portfolio date: 2026-11-29, Total holdings: 90)\n  Gabriel India Ltd (Equity) — 3.41%\n  PVR Ltd (Equity) — 2.32%\n  Pearl Global Industries Ltd (Equity) — 2.28%\n  Chalet Hotels Ltd (Equity) — 1.66%\n  Suprajit Engineering Ltd (Equity) — 1.33%\n  Aditya Vision Ltd (Equity) — 1.21%\n  Vardhman Textiles Ltd (Equity) — 1.21%\n  Fiem Industries Ltd (Equity) — 1.16%\n  JK Tyre & Industries Ltd (Equity) — 1.12%\n  LG Balakrishnan & Brothers Ltd (Equity) — 1.08%",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "holdings",
       "chunk_type": "holdings_batch",
       "chunk_index": 12,
@@ -162,12 +162,12 @@
     }
   },
   {
-    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Consumer Discretionary Sector\n(Portfolio date: 2026-10-30, Total holdings: 90)\n  JK Tyre & Industries Ltd (Equity) — 0.94%\n  Lumax Industries Ltd (Equity) — 0.79%\n  Vedant Fashions Ltd (Equity) — 0.63%\n  Redtape Ltd (Equity) — 0.60%\n  Wakefit Innovations Ltd. (Equity) — 0.56%\n  GNA Axles Ltd (Equity) — 0.45%\n  Bajaj Electricals Ltd (Equity) — 0.43%\n  La Opala RG Ltd (Equity) — 0.33%\n  Goodyear India Ltd (Equity) — 0.21%",
+    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Consumer Discretionary Sector\n(Portfolio date: 2026-11-29, Total holdings: 90)\n  Mahindra CIE Automotive Ltd (Equity) — 1.04%\n  Vishal Mega Mart Ltd. (Equity) — 1.00%\n  Shoppers Stop Ltd (Equity) — 0.95%\n  Lumax Industries Ltd (Equity) — 0.85%\n  Vedant Fashions Ltd (Equity) — 0.59%\n  Redtape Ltd (Equity) — 0.57%\n  Wakefit Innovations Ltd. (Equity) — 0.54%\n  Bajaj Electricals Ltd (Equity) — 0.43%\n  GNA Axles Ltd (Equity) — 0.41%\n  La Opala RG Ltd (Equity) — 0.35%",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "holdings",
       "chunk_type": "holdings_batch",
       "chunk_index": 13,
@@ -175,64 +175,64 @@
     }
   },
   {
-    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Financial Sector\n(Portfolio date: 2026-10-30, Total holdings: 90)\n  Bank Of Baroda (Equity) — 2.87%\n  Indian Bank (Equity) — 2.15%\n  Home First Finance Company India Ltd (Equity) — 1.84%\n  The Federal Bank Ltd (Equity) — 1.81%\n  City Union Bank Ltd (Equity) — 1.47%\n  UTI Asset Management Company Ltd (Equity) — 0.99%\n  Equitas Small Finance Bank Ltd (Equity) — 0.94%\n  DHFL VYSYA HOUSING FINANCE LIMITED EQ (Equity) — 0.78%",
+    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Consumer Discretionary Sector\n(Portfolio date: 2026-11-29, Total holdings: 90)\n  Goodyear India Ltd (Equity) — 0.21%",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "holdings",
       "chunk_type": "holdings_batch",
       "chunk_index": 14,
+      "holdings_sector": "Consumer Discretionary"
+    }
+  },
+  {
+    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Financial Sector\n(Portfolio date: 2026-11-29, Total holdings: 90)\n  Bank Of Baroda (Equity) — 3.25%\n  Indian Bank (Equity) — 2.28%\n  The Federal Bank Ltd (Equity) — 1.92%\n  Home First Finance Company India Ltd (Equity) — 1.74%\n  City Union Bank Ltd (Equity) — 1.50%\n  UTI Asset Management Company Ltd (Equity) — 1.05%\n  Equitas Small Finance Bank Ltd (Equity) — 0.87%\n  DHFL VYSYA HOUSING FINANCE LIMITED EQ (Equity) — 0.77%",
+    "metadata": {
+      "fund_name": "HDFC Small Cap Fund Direct Growth",
+      "fund_slug": "hdfc-small-cap-fund-direct-growth",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
+      "scraped_at": "2026-12-10T20:38:37.965767",
+      "section": "holdings",
+      "chunk_type": "holdings_batch",
+      "chunk_index": 15,
       "holdings_sector": "Financial"
     }
   },
   {
-    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Technology Sector\n(Portfolio date: 2026-10-30, Total holdings: 90)\n  eClerx Services Ltd (Equity) — 2.62%\n  Zensar Technologies Ltd (Equity) — 1.19%\n  Sonata Software Ltd (Equity) — 1.16%\n  Redington Ltd (Equity) — 1.14%\n  Mastek Ltd (Equity) — 0.58%",
+    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Technology Sector\n(Portfolio date: 2026-11-29, Total holdings: 90)\n  eClerx Services Ltd (Equity) — 2.42%\n  Zensar Technologies Ltd (Equity) — 1.13%\n  Sonata Software Ltd (Equity) — 1.12%\n  Redington Ltd (Equity) — 1.09%\n  Mastek Ltd (Equity) — 0.56%",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "holdings",
       "chunk_type": "holdings_batch",
-      "chunk_index": 15,
+      "chunk_index": 16,
       "holdings_sector": "Technology"
     }
   },
   {
-    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Energy & Utilities Sector\n(Portfolio date: 2026-10-30, Total holdings: 90)\n  The Great Eastern Shipping Company Ltd (Equity) — 1.85%",
+    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Energy & Utilities Sector\n(Portfolio date: 2026-11-29, Total holdings: 90)\n  The Great Eastern Shipping Company Ltd (Equity) — 1.73%",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "holdings",
       "chunk_type": "holdings_batch",
-      "chunk_index": 16,
+      "chunk_index": 17,
       "holdings_sector": "Energy & Utilities"
     }
   },
   {
-    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Diversified Sector\n(Portfolio date: 2026-10-30, Total holdings: 90)\n  Apar Industries Ltd (Equity) — 1.81%\n  KEC International Ltd (Equity) — 0.42%",
+    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Materials Sector\n(Portfolio date: 2026-11-29, Total holdings: 90)\n  Sudarshan Chemical Industries Ltd (Equity) — 1.54%\n  Akzo Nobel India Ltd (Equity) — 1.26%\n  Indigo Paints Ltd (Equity) — 0.93%\n  Sharda Cropchem Ltd (Equity) — 0.91%\n  Usha Martin Ltd (Equity) — 0.85%\n  Chambal Fertilisers & Chemicals Ltd (Equity) — 0.77%\n  Kirloskar Ferrous Industries Ltd (Equity) — 0.74%\n  Tata Steel Ltd (Equity) — 0.63%\n  Insecticides (India) Ltd (Equity) — 0.36%\n  Carborundum Universal Ltd (Equity) — 0.16%",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
-      "section": "holdings",
-      "chunk_type": "holdings_batch",
-      "chunk_index": 17,
-      "holdings_sector": "Diversified"
-    }
-  },
-  {
-    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Materials Sector\n(Portfolio date: 2026-10-30, Total holdings: 90)\n  Sudarshan Chemical Industries Ltd (Equity) — 1.48%\n  Akzo Nobel India Ltd (Equity) — 1.30%\n  Indigo Paints Ltd (Equity) — 0.99%\n  Sharda Cropchem Ltd (Equity) — 0.93%\n  Kirloskar Ferrous Industries Ltd (Equity) — 0.89%\n  Chambal Fertilisers & Chemicals Ltd (Equity) — 0.78%\n  Usha Martin Ltd (Equity) — 0.77%\n  Tata Steel Ltd (Equity) — 0.66%\n  Insecticides (India) Ltd (Equity) — 0.35%\n  Carborundum Universal Ltd (Equity) — 0.17%",
-    "metadata": {
-      "fund_name": "HDFC Small Cap Fund Direct Growth",
-      "fund_slug": "hdfc-small-cap-fund-direct-growth",
-      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "holdings",
       "chunk_type": "holdings_batch",
       "chunk_index": 18,
@@ -240,12 +240,12 @@
     }
   },
   {
-    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Consumer Staples Sector\n(Portfolio date: 2026-10-30, Total holdings: 90)\n  Dodla Dairy Ltd (Equity) — 1.26%\n  Godrej Consumer Products Ltd (Equity) — 1.24%\n  Vishal Mega Mart Ltd. (Equity) — 0.89%\n  Bajaj Consumer Care Ltd (Equity) — 0.48%\n  Emami Ltd (Equity) — 0.31%\n  Sula Vineyards Ltd (Equity) — 0.19%",
+    "content": "Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Consumer Staples Sector\n(Portfolio date: 2026-11-29, Total holdings: 90)\n  Godrej Consumer Products Ltd (Equity) — 1.33%\n  Dodla Dairy Ltd (Equity) — 1.31%\n  Bajaj Consumer Care Ltd (Equity) — 0.48%\n  Emami Ltd (Equity) — 0.35%\n  Sula Vineyards Ltd (Equity) — 0.20%",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "holdings",
       "chunk_type": "holdings_batch",
       "chunk_index": 19,
@@ -258,7 +258,7 @@
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "fund_management",
       "chunk_type": "fund_manager",
       "chunk_index": 20,
@@ -271,7 +271,7 @@
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "fund_management",
       "chunk_type": "fund_manager",
       "chunk_index": 21,
@@ -284,7 +284,7 @@
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "fund_management",
       "chunk_type": "fund_manager",
       "chunk_index": 22,
@@ -297,7 +297,7 @@
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "fund_management",
       "chunk_type": "fund_manager",
       "chunk_index": 23,
@@ -310,7 +310,7 @@
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "fund_house",
       "chunk_type": "fund_house",
       "chunk_index": 24
@@ -322,43 +322,43 @@
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "faq",
       "chunk_type": "faq",
       "chunk_index": 25
     }
   },
   {
-    "content": "Q: What kind of returns does HDFC Small Cap Fund Direct Growth provide?\nA: The HDFC Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 17.87% since its inception.",
+    "content": "Q: What kind of returns does HDFC Small Cap Fund Direct Growth provide?\nA: The HDFC Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 17.89% since its inception.",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "faq",
       "chunk_type": "faq",
       "chunk_index": 26
     }
   },
   {
-    "content": "Q: How much expense ratio is charged by HDFC Small Cap Fund Direct Growth?\nA: The term Expense Ratio used for HDFC Small Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.79% as of 09 Dec 2026...",
+    "content": "Q: How much expense ratio is charged by HDFC Small Cap Fund Direct Growth?\nA: The term Expense Ratio used for HDFC Small Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.79% as of 10 Dec 2026...",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "faq",
       "chunk_type": "faq",
       "chunk_index": 27
     }
   },
   {
-    "content": "Q: What is the AUM of HDFC Small Cap Fund Direct Growth?\nA: The AUM, short for Assets Under Management of HDFC Small Cap Fund Direct Growth is ₹38,960.36Cr as of 09 Dec 2026.",
+    "content": "Q: What is the AUM of HDFC Small Cap Fund Direct Growth?\nA: The AUM, short for Assets Under Management of HDFC Small Cap Fund Direct Growth is ₹40,825.89Cr as of 10 Dec 2026.",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "faq",
       "chunk_type": "faq",
       "chunk_index": 28
@@ -370,7 +370,7 @@
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "faq",
       "chunk_type": "faq",
       "chunk_index": 29
@@ -382,19 +382,19 @@
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "faq",
       "chunk_type": "faq",
       "chunk_index": 30
     }
   },
   {
-    "content": "Q: What is the NAV of HDFC Small Cap Fund Direct Growth?\nA: The NAV of HDFC Small Cap Fund Direct Growth is ₹157.90 as of 09 Dec 2026.",
+    "content": "Q: What is the NAV of HDFC Small Cap Fund Direct Growth?\nA: The NAV of HDFC Small Cap Fund Direct Growth is ₹156.53 as of 10 Dec 2026.",
     "metadata": {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "faq",
       "chunk_type": "faq",
       "chunk_index": 31
@@ -406,7 +406,7 @@
       "fund_name": "HDFC Small Cap Fund Direct Growth",
       "fund_slug": "hdfc-small-cap-fund-direct-growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "scraped_at": "2026-12-09T18:45:05.714963",
+      "scraped_at": "2026-12-10T20:38:37.965767",
       "section": "faq",
       "chunk_type": "faq",
       "chunk_index": 32

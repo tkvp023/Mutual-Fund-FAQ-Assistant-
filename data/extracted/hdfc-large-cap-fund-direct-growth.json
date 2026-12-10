@@ -2,12 +2,12 @@
   "fund_name": "HDFC Large Cap Fund Direct Growth",
   "fund_slug": "hdfc-large-cap-fund-direct-growth",
   "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-  "scraped_at": "2026-12-09T18:45:05.557875",
+  "scraped_at": "2026-12-10T20:38:37.565451",
   "isin": "INF179K01YV8",
   "scheme_code": "119018",
-  "nav": 1294.669,
-  "nav_date": "09-Dec-2026",
-  "aum_cr": 37466.3,
+  "nav": 1286.265,
+  "nav_date": "10-Dec-2026",
+  "aum_cr": 41863.23,
   "expense_ratio": "1.0",
   "category": "Equity",
   "sub_category": "Large Cap",
@@ -22,25 +22,25 @@
   "lock_in": "None",
   "description": "The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Large-Cap companies.",
   "returns_annualised": {
-    "1d": 0.25,
-    "1w": -0.48,
-    "1m": 2.85,
-    "3m": 6.14,
-    "6m": 12.06,
-    "1y": 2.23,
-    "3y": 8.55,
-    "5y": 12.2,
-    "10y": 13.41,
-    "since_inception": 13.22
+    "1d": 0.13,
+    "1w": 0.55,
+    "1m": 2.7,
+    "3m": 7.07,
+    "6m": 11.45,
+    "1y": 2.39,
+    "3y": 8.59,
+    "5y": 12.16,
+    "10y": 13.35,
+    "since_inception": 13.23
   },
   "returns_sip": {
-    "3m": 97.0,
-    "6m": 27.36,
-    "1y": 14.12,
-    "3y": 5.59,
-    "5y": 10.68,
-    "10y": 13.18,
-    "since_inception": 13.27
+    "3m": 95.96,
+    "6m": 27.7,
+    "1y": 14.34,
+    "3y": 5.66,
+    "5y": 10.72,
+    "10y": 13.2,
+    "since_inception": 13.28
   },
   "stats": {
     "risk": "Very High",
@@ -54,10 +54,10 @@
     "cat_return_1y": 2.63,
     "cat_return_3y": 10.78,
     "cat_return_5y": 11.15,
-    "rank_1y": 65,
+    "rank_1y": 66,
     "rank_3y": 55,
     "rank_5y": 10,
-    "rank_10y": 14
+    "rank_10y": 15
   },
   "holdings": [
     {
@@ -65,256 +65,280 @@
       "sector": "Financial",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 10.3,
-      "portfolio_date": "2026-10-30"
-    },
-    {
-      "name": "Bharti Airtel Ltd",
-      "sector": "Technology",
-      "instrument": "Equity",
-      "type": "EQUITY",
-      "pct": 7.23,
-      "portfolio_date": "2026-10-30"
+      "pct": 10.36,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "HDFC Bank Ltd",
       "sector": "Financial",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 7.17,
-      "portfolio_date": "2026-10-30"
+      "pct": 8.09,
+      "portfolio_date": "2026-11-29"
+    },
+    {
+      "name": "Bharti Airtel Ltd",
+      "sector": "Technology",
+      "instrument": "Equity",
+      "type": "EQUITY",
+      "pct": 7.04,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Kotak Mahindra Bank Ltd",
       "sector": "Financial",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 6.7,
-      "portfolio_date": "2026-10-30"
+      "pct": 6.64,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Titan Company Ltd",
       "sector": "Consumer Discretionary",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 4.88,
-      "portfolio_date": "2026-10-30"
+      "pct": 4.64,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Torrent Pharmaceuticals Ltd",
       "sector": "Healthcare",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 3.92,
-      "portfolio_date": "2026-10-30"
+      "pct": 3.93,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Axis Bank Ltd",
       "sector": "Financial",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 3.48,
-      "portfolio_date": "2026-10-30"
-    },
-    {
-      "name": "Repo",
-      "sector": "Unspecified",
-      "instrument": "Repo",
-      "type": "CASH",
-      "pct": 3.48,
-      "portfolio_date": "2026-10-30"
+      "pct": 3.56,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Reliance Industries Ltd",
       "sector": "Energy & Utilities",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 3.12,
-      "portfolio_date": "2026-10-30"
+      "pct": 3.32,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Bajaj Finserv Ltd",
       "sector": "Financial",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 2.93,
-      "portfolio_date": "2026-10-30"
+      "pct": 2.96,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Zomato Ltd",
       "sector": "Technology",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 2.78,
-      "portfolio_date": "2026-10-30"
+      "pct": 2.76,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Bajaj Auto Ltd",
       "sector": "Consumer Discretionary",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 2.66,
-      "portfolio_date": "2026-10-30"
-    },
-    {
-      "name": "Infosys Ltd",
-      "sector": "Technology",
-      "instrument": "Equity",
-      "type": "EQUITY",
-      "pct": 2.61,
-      "portfolio_date": "2026-10-30"
+      "pct": 2.43,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Lupin Ltd",
       "sector": "Healthcare",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 2.48,
-      "portfolio_date": "2026-10-30"
+      "pct": 2.33,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Cholamandalam Investment & Finance Company Ltd",
       "sector": "Financial",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 2.22,
-      "portfolio_date": "2026-10-30"
+      "pct": 2.26,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Ambuja Cements Ltd",
       "sector": "Materials",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 2.07,
-      "portfolio_date": "2026-10-30"
-    },
-    {
-      "name": "Larsen & Toubro Ltd",
-      "sector": "Industrials",
-      "instrument": "Equity",
-      "type": "EQUITY",
-      "pct": 2.03,
-      "portfolio_date": "2026-10-30"
+      "pct": 2.09,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Interglobe Aviation Ltd",
       "sector": "Industrials",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 1.95,
-      "portfolio_date": "2026-10-30"
-    },
-    {
-      "name": "NTPC Ltd",
-      "sector": "Energy & Utilities",
-      "instrument": "Equity",
-      "type": "EQUITY",
-      "pct": 1.88,
-      "portfolio_date": "2026-10-30"
+      "pct": 2.02,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "State Bank of India",
       "sector": "Financial",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 1.83,
-      "portfolio_date": "2026-10-30"
+      "pct": 1.98,
+      "portfolio_date": "2026-11-29"
+    },
+    {
+      "name": "Larsen & Toubro Ltd",
+      "sector": "Industrials",
+      "instrument": "Equity",
+      "type": "EQUITY",
+      "pct": 1.97,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Mankind Pharma Ltd.",
       "sector": "Healthcare",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 1.82,
-      "portfolio_date": "2026-10-30"
+      "pct": 1.79,
+      "portfolio_date": "2026-11-29"
+    },
+    {
+      "name": "NTPC Ltd",
+      "sector": "Energy & Utilities",
+      "instrument": "Equity",
+      "type": "EQUITY",
+      "pct": 1.79,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Tata Motors Ltd",
       "sector": "Industrials",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 1.81,
-      "portfolio_date": "2026-10-30"
+      "pct": 1.76,
+      "portfolio_date": "2026-11-29"
+    },
+    {
+      "name": "Repo",
+      "sector": "Unspecified",
+      "instrument": "Repo",
+      "type": "CASH",
+      "pct": 1.71,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "United Spirits Ltd",
       "sector": "Consumer Staples",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 1.7,
-      "portfolio_date": "2026-10-30"
+      "pct": 1.68,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Max Healthcare Institute Ltd",
       "sector": "Healthcare",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 1.52,
-      "portfolio_date": "2026-10-30"
-    },
-    {
-      "name": "Indusind Bank Ltd",
-      "sector": "Financial",
-      "instrument": "Equity",
-      "type": "EQUITY",
-      "pct": 1.38,
-      "portfolio_date": "2026-10-30"
-    },
-    {
-      "name": "Tata Consumer Products Ltd",
-      "sector": "Consumer Staples",
-      "instrument": "Equity",
-      "type": "EQUITY",
-      "pct": 1.38,
-      "portfolio_date": "2026-10-30"
+      "pct": 1.67,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "ICICI Prudential Asset Management Company Ltd.",
       "sector": "Financial",
       "instrument": "Equity",
       "type": "EQUITY",
+      "pct": 1.58,
+      "portfolio_date": "2026-11-29"
+    },
+    {
+      "name": "Indusind Bank Ltd",
+      "sector": "Financial",
+      "instrument": "Equity",
+      "type": "EQUITY",
+      "pct": 1.4,
+      "portfolio_date": "2026-11-29"
+    },
+    {
+      "name": "Tata Consumer Products Ltd",
+      "sector": "Consumer Staples",
+      "instrument": "Equity",
+      "type": "EQUITY",
       "pct": 1.34,
-      "portfolio_date": "2026-10-30"
+      "portfolio_date": "2026-11-29"
+    },
+    {
+      "name": "National Stock Exchange Of India Ltd Equity",
+      "sector": "Financial",
+      "instrument": "Equity",
+      "type": "EQUITY",
+      "pct": 1.24,
+      "portfolio_date": "2026-11-29"
+    },
+    {
+      "name": "Vishal Mega Mart Ltd.",
+      "sector": "Consumer Discretionary",
+      "instrument": "Equity",
+      "type": "EQUITY",
+      "pct": 1.18,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Havells India Ltd",
       "sector": "Consumer Discretionary",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 1.17,
-      "portfolio_date": "2026-10-30"
+      "pct": 1.15,
+      "portfolio_date": "2026-11-29"
+    },
+    {
+      "name": "SBI Funds Management Ltd",
+      "sector": "Financial",
+      "instrument": "Equity",
+      "type": "EQUITY",
+      "pct": 1.1,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Hyundai Motor India Ltd.",
       "sector": "Consumer Discretionary",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 1.12,
-      "portfolio_date": "2026-10-30"
-    },
-    {
-      "name": "Vishal Mega Mart Ltd.",
-      "sector": "Consumer Staples",
-      "instrument": "Equity",
-      "type": "EQUITY",
-      "pct": 1.11,
-      "portfolio_date": "2026-10-30"
-    },
-    {
-      "name": "Adani Ports and Special Economic Zone Ltd",
-      "sector": "Industrials",
-      "instrument": "Equity",
-      "type": "EQUITY",
-      "pct": 1.08,
-      "portfolio_date": "2026-10-30"
+      "pct": 1.04,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Eicher Motors Ltd",
       "sector": "Consumer Discretionary",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 0.99,
-      "portfolio_date": "2026-10-30"
+      "pct": 1,
+      "portfolio_date": "2026-11-29"
+    },
+    {
+      "name": "Adani Ports and Special Economic Zone Ltd",
+      "sector": "Industrials",
+      "instrument": "Equity",
+      "type": "EQUITY",
+      "pct": 0.97,
+      "portfolio_date": "2026-11-29"
+    },
+    {
+      "name": "Infosys Ltd",
+      "sector": "Technology",
+      "instrument": "Equity",
+      "type": "EQUITY",
+      "pct": 0.95,
+      "portfolio_date": "2026-11-29"
+    },
+    {
+      "name": "Swiggy Ltd.",
+      "sector": "Technology",
+      "instrument": "Equity",
+      "type": "EQUITY",
+      "pct": 0.92,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "SRF Ltd",
@@ -322,23 +346,15 @@
       "instrument": "Equity",
       "type": "EQUITY",
       "pct": 0.87,
-      "portfolio_date": "2026-10-30"
-    },
-    {
-      "name": "Swiggy Ltd.",
-      "sector": "Technology",
-      "instrument": "Equity",
-      "type": "EQUITY",
-      "pct": 0.87,
-      "portfolio_date": "2026-10-30"
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "TATA CAPITAL LIMITED EQ",
       "sector": "Financial",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 0.7,
-      "portfolio_date": "2026-10-30"
+      "pct": 0.86,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Dabur India Ltd",
@@ -346,103 +362,103 @@
       "instrument": "Equity",
       "type": "EQUITY",
       "pct": 0.67,
-      "portfolio_date": "2026-10-30"
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Mahindra & Mahindra Ltd",
       "sector": "Consumer Discretionary",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 0.6,
-      "portfolio_date": "2026-10-30"
+      "pct": 0.66,
+      "portfolio_date": "2026-11-29"
+    },
+    {
+      "name": "Bharat Petroleum Corporation Ltd",
+      "sector": "Energy & Utilities",
+      "instrument": "Equity",
+      "type": "EQUITY",
+      "pct": 0.66,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "CG Power & Industrial Solutions Ltd",
       "sector": "Industrials",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 0.58,
-      "portfolio_date": "2026-10-30"
+      "pct": 0.53,
+      "portfolio_date": "2026-11-29"
     },
     {
-      "name": "SBI Funds Management Ltd",
-      "sector": "Financial",
+      "name": "Hitachi Energy India Ltd",
+      "sector": "Industrials",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 0.58,
-      "portfolio_date": "2026-10-30"
-    },
-    {
-      "name": "Jio Platforms Ltd",
-      "sector": "Technology",
-      "instrument": "Equity",
-      "type": "EQUITY",
-      "pct": 0.51,
-      "portfolio_date": "2026-10-30"
-    },
-    {
-      "name": "GOVERNMENT OF INDIA 36185 GOI 07JL40 6.68 FV RS 100",
-      "sector": "Entities",
-      "instrument": "GOI Securities",
-      "type": "DEBT",
-      "pct": 0.5,
-      "portfolio_date": "2026-10-30"
+      "pct": 0.52,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Bharat Electronics Ltd",
       "sector": "Industrials",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 0.44,
-      "portfolio_date": "2026-10-30"
+      "pct": 0.49,
+      "portfolio_date": "2026-11-29"
+    },
+    {
+      "name": "GOVERNMENT OF INDIA 36185 GOI 07JL40 6.68 FV RS 100",
+      "sector": "Entities",
+      "instrument": "GOI Securities",
+      "type": "DEBT",
+      "pct": 0.45,
+      "portfolio_date": "2026-11-29"
+    },
+    {
+      "name": "Jio Platforms Ltd",
+      "sector": "Technology",
+      "instrument": "Equity",
+      "type": "EQUITY",
+      "pct": 0.45,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "DLF Ltd",
       "sector": "Real Estate",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 0.39,
-      "portfolio_date": "2026-10-30"
+      "pct": 0.41,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Tata Motors Ltd",
       "sector": "Consumer Discretionary",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 0.38,
-      "portfolio_date": "2026-10-30"
+      "pct": 0.33,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Billionbrains Garage Ventures Ltd.",
       "sector": "Financial",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 0.3,
-      "portfolio_date": "2026-10-30"
+      "pct": 0.31,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Cummins India Ltd",
       "sector": "Industrials",
       "instrument": "Equity",
       "type": "EQUITY",
-      "pct": 0.27,
-      "portfolio_date": "2026-10-30"
-    },
-    {
-      "name": "National Stock Exchange Of India Ltd Equity",
-      "sector": "Financial",
-      "instrument": "Equity",
-      "type": "EQUITY",
-      "pct": 0.25,
-      "portfolio_date": "2026-10-30"
+      "pct": 0.24,
+      "portfolio_date": "2026-11-29"
     },
     {
       "name": "Net Payables",
       "sector": "Unspecified",
       "instrument": "Net Payables",
       "type": "CASH",
-      "pct": -0.05,
-      "portfolio_date": "2026-10-30"
+      "pct": -0.1,
+      "portfolio_date": "2026-11-29"
     }
   ],
   "fund_managers": [
@@ -550,39 +566,39 @@
   "peers": [
     {
       "name": "Invesco India Large Cap Fund Direct Growth",
-      "return_1y": 11.01,
-      "return_3y": 14.75,
+      "return_1y": 11.39,
+      "return_3y": 14.81,
       "aum_cr": 2358.89
     },
     {
       "name": "Bandhan Large Cap Fund Direct Growth",
-      "return_1y": 7.72,
+      "return_1y": 7.81,
       "return_3y": 13.58,
-      "aum_cr": 2134.77
+      "aum_cr": 2473.86
     },
     {
       "name": "Nippon India Large Cap Fund Direct Growth",
-      "return_1y": 3.8,
-      "return_3y": 11.92,
+      "return_1y": 4.06,
+      "return_3y": 11.96,
       "aum_cr": 59236.23
     },
     {
       "name": "DSP Large Cap Fund Direct Growth",
-      "return_1y": 2.32,
-      "return_3y": 11.52,
+      "return_1y": 2.23,
+      "return_3y": 11.39,
       "aum_cr": 7740.28
     },
     {
       "name": "HDFC Large Cap Fund Direct Growth",
-      "return_1y": 2.23,
-      "return_3y": 8.55,
-      "aum_cr": 37466.3
+      "return_1y": 2.39,
+      "return_3y": 8.59,
+      "aum_cr": 41863.23
     }
   ],
   "analysis": {
     "pros": [
       "Lower expense ratio: 1%",
-      "10Y annualised returns higher than category average by 0.25%",
+      "10Y annualised returns higher than category average by 0.19%",
       "Lower base expense ratio: 0.81%"
     ],
     "cons": [
@@ -597,15 +613,15 @@
     },
     {
       "question": "What kind of returns does HDFC Large Cap Fund Direct Growth provide?",
-      "answer": "The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.22% since its inception."
+      "answer": "The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.23% since its inception."
     },
     {
       "question": "How much expense ratio is charged by HDFC Large Cap Fund Direct Growth?",
-      "answer": "The term Expense Ratio used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 09 Dec 2026..."
+      "answer": "The term Expense Ratio used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 10 Dec 2026..."
     },
     {
       "question": "What is the AUM of HDFC Large Cap Fund Direct Growth?",
-      "answer": "The AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹37,466.30Cr as of 09 Dec 2026."
+      "answer": "The AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 10 Dec 2026."
     },
     {
       "question": "How to Redeem HDFC Large Cap Fund Direct Growth?",
@@ -617,7 +633,7 @@
     },
     {
       "question": "What is the NAV of HDFC Large Cap Fund Direct Growth?",
-      "answer": "The NAV of HDFC Large Cap Fund Direct Growth is ₹1,294.67 as of 09 Dec 2026."
+      "answer": "The NAV of HDFC Large Cap Fund Direct Growth is ₹1,286.27 as of 10 Dec 2026."
     },
     {
       "question": "What is the PE and PB ratio of HDFC Large Cap Fund Direct Growth?",
@@ -631,7 +647,7 @@
     "phone": "022 – 66316333",
     "email": "shareholders.relations@hdfcfund.com"
   },
-  "raw_text_length": 23464,
+  "raw_text_length": 23585,
   "section_names": [
     "fund_house",
     "overview",
