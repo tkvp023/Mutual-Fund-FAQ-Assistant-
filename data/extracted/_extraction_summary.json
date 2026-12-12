@@ -1,5 +1,5 @@
 {
-  "extraction_timestamp": "2026-12-11T21:45:53.908822",
+  "extraction_timestamp": "2026-12-12T20:28:51.146072",
   "total_documents": 5,
   "documents_summary": [
     {
@@ -12,18 +12,18 @@
       "holdings_count": 78,
       "faq_count": 8,
       "returns": {
-        "1d": -0.9,
-        "1w": 0.71,
-        "1m": 2.52,
-        "3m": 0.51,
-        "6m": 6.55,
-        "1y": 5.28,
-        "3y": 14.1,
-        "5y": 18.55,
-        "10y": 17.82,
-        "since_inception": 19.77
+        "1d": 0.23,
+        "1w": 0.76,
+        "1m": 1.65,
+        "3m": 1.19,
+        "6m": 7.63,
+        "1y": 5.29,
+        "3y": 13.99,
+        "5y": 18.59,
+        "10y": 17.85,
+        "since_inception": 19.79
       },
-      "raw_text_length": 24858
+      "raw_text_length": 24860
     },
     {
       "fund_name": "HDFC Gold ETF Fund of Fund Direct Plan Growth",
@@ -35,18 +35,18 @@
       "holdings_count": 3,
       "faq_count": 8,
       "returns": {
-        "1d": -0.15,
-        "1w": 1.71,
-        "1m": -9.79,
-        "3m": -16.51,
-        "6m": -13.1,
-        "1y": -0.86,
-        "3y": 25.79,
-        "5y": 20.57,
-        "10y": 15.29,
-        "since_inception": 9.61
+        "1d": -0.95,
+        "1w": 1.73,
+        "1m": -9.46,
+        "3m": -16.59,
+        "6m": -12.48,
+        "1y": -2.53,
+        "3y": 25.96,
+        "5y": 20.33,
+        "10y": 15.17,
+        "since_inception": 9.53
       },
-      "raw_text_length": 20404
+      "raw_text_length": 20406
     },
     {
       "fund_name": "HDFC Large Cap Fund Direct Growth",
@@ -58,18 +58,18 @@
       "holdings_count": 50,
       "faq_count": 8,
       "returns": {
-        "1d": -0.65,
-        "1w": -0.04,
-        "1m": 2.03,
-        "3m": 6.22,
-        "6m": 10.94,
-        "1y": 2.01,
-        "3y": 8.35,
-        "5y": 12.0,
-        "10y": 13.27,
-        "since_inception": 13.17
+        "1d": 1.08,
+        "1w": 1.02,
+        "1m": 2.38,
+        "3m": 7.57,
+        "6m": 12.13,
+        "1y": 2.65,
+        "3y": 8.64,
+        "5y": 12.24,
+        "10y": 13.39,
+        "since_inception": 13.26
       },
-      "raw_text_length": 23585
+      "raw_text_length": 23584
     },
     {
       "fund_name": "HDFC Silver ETF FoF Direct Growth",
@@ -81,16 +81,16 @@
       "holdings_count": 3,
       "faq_count": 8,
       "returns": {
-        "1d": -0.01,
-        "1w": -0.78,
-        "1m": -15.89,
-        "3m": -33.61,
-        "6m": -32.65,
-        "1y": -15.95,
-        "3y": 26.36,
-        "since_inception": 25.89
+        "1d": -2.75,
+        "1w": 0.71,
+        "1m": -18.33,
+        "3m": -33.33,
+        "6m": -34.87,
+        "1y": -19.84,
+        "3y": 26.43,
+        "since_inception": 25.02
       },
-      "raw_text_length": 20560
+      "raw_text_length": 20565
     },
     {
       "fund_name": "HDFC Small Cap Fund Direct Growth",
@@ -102,18 +102,18 @@
       "holdings_count": 90,
       "faq_count": 8,
       "returns": {
-        "1d": -0.87,
-        "1w": 0.13,
-        "1m": 1.89,
-        "3m": -2.01,
-        "6m": 3.33,
-        "1y": 0.04,
-        "3y": 7.68,
-        "5y": 13.67,
-        "10y": 17.68,
-        "since_inception": 17.81
+        "1d": -0.21,
+        "1w": -0.16,
+        "1m": 0.61,
+        "3m": -2.11,
+        "6m": 3.83,
+        "1y": -0.41,
+        "3y": 7.46,
+        "5y": 13.61,
+        "10y": 17.65,
+        "since_inception": 17.79
       },
-      "raw_text_length": 26240
+      "raw_text_length": 26242
     }
   ]
 }
