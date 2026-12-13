@@ -1,7 +1,7 @@
 {
   "phase": "Phase 2: Re-Extract + Chunk",
-  "timestamp": "2026-12-12T20:28:51.151507",
-  "duration_seconds": 0.6,
+  "timestamp": "2026-12-13T19:46:31.707878",
+  "duration_seconds": 1.0,
   "documents": 5,
   "total_chunks": 131,
   "chunks_per_fund": {
