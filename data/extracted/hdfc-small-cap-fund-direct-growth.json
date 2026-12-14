@@ -2,11 +2,11 @@
   "fund_name": "HDFC Small Cap Fund Direct Growth",
   "fund_slug": "hdfc-small-cap-fund-direct-growth",
   "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-  "scraped_at": "2026-12-13T19:46:31.691445",
+  "scraped_at": "2026-12-14T22:02:13.725869",
   "isin": "INF179KA1RW5",
   "scheme_code": "130503",
-  "nav": 156.202,
-  "nav_date": "11-Dec-2026",
+  "nav": 156.428,
+  "nav_date": "14-Dec-2026",
   "aum_cr": 40825.89,
   "expense_ratio": "0.79",
   "category": "Equity",
@@ -51,7 +51,7 @@
     "standard_deviation": 17.51,
     "sortino_ratio": 0.29,
     "mean_return": 9.09,
-    "cat_return_1y": 15.16,
+    "cat_return_1y": 15.17,
     "cat_return_3y": 12.65,
     "cat_return_5y": 15.34,
     "rank_1y": 48,
@@ -950,11 +950,11 @@
     },
     {
       "question": "How much expense ratio is charged by HDFC Small Cap Fund Direct Growth?",
-      "answer": "The term Expense Ratio used for HDFC Small Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.79% as of 13 Dec 2026..."
+      "answer": "The term Expense Ratio used for HDFC Small Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.79% as of 14 Dec 2026..."
     },
     {
       "question": "What is the AUM of HDFC Small Cap Fund Direct Growth?",
-      "answer": "The AUM, short for Assets Under Management of HDFC Small Cap Fund Direct Growth is ₹40,825.89Cr as of 13 Dec 2026."
+      "answer": "The AUM, short for Assets Under Management of HDFC Small Cap Fund Direct Growth is ₹40,825.89Cr as of 14 Dec 2026."
     },
     {
       "question": "How to Redeem HDFC Small Cap Fund Direct Growth?",
@@ -966,7 +966,7 @@
     },
     {
       "question": "What is the NAV of HDFC Small Cap Fund Direct Growth?",
-      "answer": "The NAV of HDFC Small Cap Fund Direct Growth is ₹156.20 as of 11 Dec 2026."
+      "answer": "The NAV of HDFC Small Cap Fund Direct Growth is ₹156.43 as of 14 Dec 2026."
     },
     {
       "question": "What is the PE and PB ratio of HDFC Small Cap Fund Direct Growth?",
