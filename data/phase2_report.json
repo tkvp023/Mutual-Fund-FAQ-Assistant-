@@ -1,15 +1,15 @@
 {
   "phase": "Phase 2: Re-Extract + Chunk",
-  "timestamp": "2026-12-16T00:58:50.850151",
-  "duration_seconds": 0.6,
+  "timestamp": "2026-12-16T15:51:57.701915",
+  "duration_seconds": 1.1,
   "documents": 5,
   "total_chunks": 131,
   "chunks_per_fund": {
-    "HDFC Small Cap Fund Direct Growth": 33,
-    "HDFC Large Cap Fund Direct Growth": 31,
     "HDFC Mid Cap Fund Direct Growth": 31,
     "HDFC Gold ETF Fund of Fund Direct Plan Growth": 18,
-    "HDFC Silver ETF FoF Direct Growth": 18
+    "HDFC Large Cap Fund Direct Growth": 31,
+    "HDFC Silver ETF FoF Direct Growth": 18,
+    "HDFC Small Cap Fund Direct Growth": 33
   },
   "chunks_per_section": {
     "overview": 5,
@@ -25,48 +25,6 @@
     "faq": 40
   },
   "documents_detail": [
-    {
-      "fund_name": "HDFC Small Cap Fund Direct Growth",
-      "nav": 155.701,
-      "nav_date": "15-Dec-2026",
-      "aum_cr": 40825.89,
-      "expense_ratio": "0.79",
-      "holdings": 90,
-      "faq": 8,
-      "returns": {
-        "1d": -0.46,
-        "1w": -1.13,
-        "1m": -0.56,
-        "3m": -1.21,
-        "6m": 0.26,
-        "1y": -1.86,
-        "3y": 6.61,
-        "5y": 13.23,
-        "10y": 17.83,
-        "since_inception": 17.75
-      }
-    },
-    {
-      "fund_name": "HDFC Large Cap Fund Direct Growth",
-      "nav": 1300.544,
-      "nav_date": "15-Dec-2026",
-      "aum_cr": 41863.23,
-      "expense_ratio": "0.99",
-      "holdings": 50,
-      "faq": 8,
-      "returns": {
-        "1d": -0.11,
-        "1w": 0.58,
-        "1m": 2.85,
-        "3m": 9.28,
-        "6m": 8.49,
-        "1y": 2.12,
-        "3y": 7.9,
-        "5y": 12.53,
-        "10y": 13.57,
-        "since_inception": 13.25
-      }
-    },
     {
       "fund_name": "HDFC Mid Cap Fund Direct Growth",
       "nav": 234.709,
@@ -110,6 +68,27 @@
       }
     },
     {
+      "fund_name": "HDFC Large Cap Fund Direct Growth",
+      "nav": 1300.544,
+      "nav_date": "15-Dec-2026",
+      "aum_cr": 41863.23,
+      "expense_ratio": "0.99",
+      "holdings": 50,
+      "faq": 8,
+      "returns": {
+        "1d": -0.11,
+        "1w": 0.58,
+        "1m": 2.85,
+        "3m": 9.28,
+        "6m": 8.49,
+        "1y": 2.12,
+        "3y": 7.9,
+        "5y": 12.53,
+        "10y": 13.57,
+        "since_inception": 13.25
+      }
+    },
+    {
       "fund_name": "HDFC Silver ETF FoF Direct Growth",
       "nav": 24.3583,
       "nav_date": "15-Dec-2026",
@@ -126,6 +105,27 @@
         "1y": -24.13,
         "3y": 24.14,
         "since_inception": 24.26
+      }
+    },
+    {
+      "fund_name": "HDFC Small Cap Fund Direct Growth",
+      "nav": 155.701,
+      "nav_date": "15-Dec-2026",
+      "aum_cr": 40825.89,
+      "expense_ratio": "0.79",
+      "holdings": 90,
+      "faq": 8,
+      "returns": {
+        "1d": -0.46,
+        "1w": -1.13,
+        "1m": -0.56,
+        "3m": -1.21,
+        "6m": 0.26,
+        "1y": -1.86,
+        "3y": 6.61,
+        "5y": 13.23,
+        "10y": 17.83,
+        "since_inception": 17.75
       }
     }
   ]

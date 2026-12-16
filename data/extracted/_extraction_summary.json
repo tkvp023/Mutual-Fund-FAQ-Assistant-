@@ -1,53 +1,7 @@
 {
-  "extraction_timestamp": "2026-12-16T00:58:50.846170",
+  "extraction_timestamp": "2026-12-16T15:51:57.695177",
   "total_documents": 5,
   "documents_summary": [
-    {
-      "fund_name": "HDFC Small Cap Fund Direct Growth",
-      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-      "nav": 155.701,
-      "nav_date": "15-Dec-2026",
-      "aum_cr": 40825.89,
-      "expense_ratio": "0.79",
-      "holdings_count": 90,
-      "faq_count": 8,
-      "returns": {
-        "1d": -0.46,
-        "1w": -1.13,
-        "1m": -0.56,
-        "3m": -1.21,
-        "6m": 0.26,
-        "1y": -1.86,
-        "3y": 6.61,
-        "5y": 13.23,
-        "10y": 17.83,
-        "since_inception": 17.75
-      },
-      "raw_text_length": 26242
-    },
-    {
-      "fund_name": "HDFC Large Cap Fund Direct Growth",
-      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-      "nav": 1300.544,
-      "nav_date": "15-Dec-2026",
-      "aum_cr": 41863.23,
-      "expense_ratio": "0.99",
-      "holdings_count": 50,
-      "faq_count": 8,
-      "returns": {
-        "1d": -0.11,
-        "1w": 0.58,
-        "1m": 2.85,
-        "3m": 9.28,
-        "6m": 8.49,
-        "1y": 2.12,
-        "3y": 7.9,
-        "5y": 12.53,
-        "10y": 13.57,
-        "since_inception": 13.25
-      },
-      "raw_text_length": 23584
-    },
     {
       "fund_name": "HDFC Mid Cap Fund Direct Growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
@@ -95,6 +49,29 @@
       "raw_text_length": 20406
     },
     {
+      "fund_name": "HDFC Large Cap Fund Direct Growth",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+      "nav": 1300.544,
+      "nav_date": "15-Dec-2026",
+      "aum_cr": 41863.23,
+      "expense_ratio": "0.99",
+      "holdings_count": 50,
+      "faq_count": 8,
+      "returns": {
+        "1d": -0.11,
+        "1w": 0.58,
+        "1m": 2.85,
+        "3m": 9.28,
+        "6m": 8.49,
+        "1y": 2.12,
+        "3y": 7.9,
+        "5y": 12.53,
+        "10y": 13.57,
+        "since_inception": 13.25
+      },
+      "raw_text_length": 23584
+    },
+    {
       "fund_name": "HDFC Silver ETF FoF Direct Growth",
       "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth",
       "nav": 24.3583,
@@ -114,6 +91,29 @@
         "since_inception": 24.26
       },
       "raw_text_length": 20562
+    },
+    {
+      "fund_name": "HDFC Small Cap Fund Direct Growth",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
+      "nav": 155.701,
+      "nav_date": "15-Dec-2026",
+      "aum_cr": 40825.89,
+      "expense_ratio": "0.79",
+      "holdings_count": 90,
+      "faq_count": 8,
+      "returns": {
+        "1d": -0.46,
+        "1w": -1.13,
+        "1m": -0.56,
+        "3m": -1.21,
+        "6m": 0.26,
+        "1y": -1.86,
+        "3y": 6.61,
+        "5y": 13.23,
+        "10y": 17.83,
+        "since_inception": 17.75
+      },
+      "raw_text_length": 26242
     }
   ]
 }
