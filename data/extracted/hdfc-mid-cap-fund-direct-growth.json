@@ -2,11 +2,11 @@
   "fund_name": "HDFC Mid Cap Fund Direct Growth",
   "fund_slug": "hdfc-mid-cap-fund-direct-growth",
   "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-  "scraped_at": "2026-12-18T11:00:04.366314",
+  "scraped_at": "2026-12-19T10:31:40.685010",
   "isin": "INF179K01XQ0",
   "scheme_code": "118989",
-  "nav": 234.303,
-  "nav_date": "17-Dec-2026",
+  "nav": 235.822,
+  "nav_date": "18-Dec-2026",
   "aum_cr": 109847.79,
   "expense_ratio": "0.73",
   "category": "Equity",
@@ -22,11 +22,11 @@
   "lock_in": "None",
   "description": "The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Mid-Cap companies.",
   "returns_annualised": {
-    "1d": 0.32,
-    "1w": 0.64,
-    "1m": 1.63,
-    "3m": 2.09,
-    "6m": 4.47,
+    "1d": 0.65,
+    "1w": 1.06,
+    "1m": 3.15,
+    "3m": 1.91,
+    "6m": 4.52,
     "1y": 5.54,
     "3y": 13.36,
     "5y": 19.53,
@@ -794,32 +794,32 @@
   "peers": [
     {
       "name": "Invesco India Mid Cap Fund Direct Growth",
-      "return_1y": 18.99,
-      "return_3y": 22.98,
+      "return_1y": 19.02,
+      "return_3y": 23.13,
       "aum_cr": 18790.41
     },
     {
       "name": "HSBC Midcap Fund Direct Growth",
-      "return_1y": 23.47,
-      "return_3y": 19.65,
+      "return_1y": 24.38,
+      "return_3y": 20.16,
       "aum_cr": 18512.78
     },
     {
       "name": "WhiteOak Capital Mid Cap Fund Direct Growth",
-      "return_1y": 14.01,
-      "return_3y": 17.69,
+      "return_1y": 14.75,
+      "return_3y": 18.04,
       "aum_cr": 8759.6
     },
     {
       "name": "Edelweiss Mid Cap Direct Plan Growth",
-      "return_1y": 7.03,
-      "return_3y": 15.89,
+      "return_1y": 7.32,
+      "return_3y": 16.13,
       "aum_cr": 20753.35
     },
     {
       "name": "Nippon India Growth Mid Cap Fund Direct Growth",
-      "return_1y": 9.21,
-      "return_3y": 13.47,
+      "return_1y": 9.84,
+      "return_3y": 13.62,
       "aum_cr": 53832.19
     }
   ],
@@ -845,11 +845,11 @@
     },
     {
       "question": "How much expense ratio is charged by HDFC Mid Cap Fund Direct Growth?",
-      "answer": "The term Expense Ratio used for HDFC Mid Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.73% as of 18 Dec 2026..."
+      "answer": "The term Expense Ratio used for HDFC Mid Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.73% as of 19 Dec 2026..."
     },
     {
       "question": "What is the AUM of HDFC Mid Cap Fund Direct Growth?",
-      "answer": "The AUM, short for Assets Under Management of HDFC Mid Cap Fund Direct Growth is ₹1,09,847.79Cr as of 18 Dec 2026."
+      "answer": "The AUM, short for Assets Under Management of HDFC Mid Cap Fund Direct Growth is ₹1,09,847.79Cr as of 19 Dec 2026."
     },
     {
       "question": "How to Redeem HDFC Mid Cap Fund Direct Growth?",
@@ -861,7 +861,7 @@
     },
     {
       "question": "What is the NAV of HDFC Mid Cap Fund Direct Growth?",
-      "answer": "The NAV of HDFC Mid Cap Fund Direct Growth is ₹234.30 as of 17 Dec 2026."
+      "answer": "The NAV of HDFC Mid Cap Fund Direct Growth is ₹235.82 as of 18 Dec 2026."
     },
     {
       "question": "What is the PE and PB ratio of HDFC Mid Cap Fund Direct Growth?",

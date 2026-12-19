@@ -1,8 +1,8 @@
 {
   "phase": "Phase 1: Web Scraping & Content Extraction",
-  "start_time": "2026-12-18T10:59:18.581117",
-  "end_time": "2026-12-18T11:00:04.025063",
-  "duration_seconds": 45.4,
+  "start_time": "2026-12-19T10:30:54.446462",
+  "end_time": "2026-12-19T10:31:40.145822",
+  "duration_seconds": 45.7,
   "scraping": {
     "total_urls": 5,
     "successful": 5,
@@ -16,7 +16,7 @@
         "fund_name": "HDFC Gold ETF Fund of Fund Direct Plan Growth",
         "source_url": "https://groww.in/mutual-funds/hdfc-gold-etf-fund-of-fund-direct-plan-growth",
         "raw_text_length": 20406,
-        "nav_data": 38.8686,
+        "nav_data": 38.613,
         "returns_found": 10,
         "holdings_found": 3,
         "faqs_found": 8
@@ -25,7 +25,7 @@
         "fund_name": "HDFC Large Cap Fund Direct Growth",
         "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
         "raw_text_length": 23584,
-        "nav_data": 1296.967,
+        "nav_data": 1298.817,
         "returns_found": 10,
         "holdings_found": 50,
         "faqs_found": 8
@@ -34,7 +34,7 @@
         "fund_name": "HDFC Small Cap Fund Direct Growth",
         "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
         "raw_text_length": 26242,
-        "nav_data": 155.971,
+        "nav_data": 157.078,
         "returns_found": 10,
         "holdings_found": 90,
         "faqs_found": 8
@@ -43,7 +43,7 @@
         "fund_name": "HDFC Silver ETF FoF Direct Growth",
         "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth",
         "raw_text_length": 20565,
-        "nav_data": 24.6082,
+        "nav_data": 24.2236,
         "returns_found": 8,
         "holdings_found": 3,
         "faqs_found": 8
@@ -52,7 +52,7 @@
         "fund_name": "HDFC Mid Cap Fund Direct Growth",
         "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
         "raw_text_length": 24860,
-        "nav_data": 234.303,
+        "nav_data": 235.822,
         "returns_found": 10,
         "holdings_found": 78,
         "faqs_found": 8

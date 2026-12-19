@@ -2,11 +2,11 @@
   "fund_name": "HDFC Large Cap Fund Direct Growth",
   "fund_slug": "hdfc-large-cap-fund-direct-growth",
   "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-  "scraped_at": "2026-12-18T11:00:04.645375",
+  "scraped_at": "2026-12-19T10:31:40.416979",
   "isin": "INF179K01YV8",
   "scheme_code": "119018",
-  "nav": 1296.967,
-  "nav_date": "17-Dec-2026",
+  "nav": 1298.817,
+  "nav_date": "18-Dec-2026",
   "aum_cr": 41863.23,
   "expense_ratio": "1.0",
   "category": "Equity",
@@ -22,11 +22,11 @@
   "lock_in": "None",
   "description": "The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Large-Cap companies.",
   "returns_annualised": {
-    "1d": 0.22,
-    "1w": 0.83,
-    "1m": 1.42,
-    "3m": 8.38,
-    "6m": 7.57,
+    "1d": 0.14,
+    "1w": -0.1,
+    "1m": 2.47,
+    "3m": 7.99,
+    "6m": 7.1,
     "1y": 2.61,
     "3y": 7.79,
     "5y": 12.84,
@@ -566,26 +566,26 @@
   "peers": [
     {
       "name": "Invesco India Large Cap Fund Direct Growth",
-      "return_1y": 11.71,
-      "return_3y": 13.79,
+      "return_1y": 12.21,
+      "return_3y": 13.9,
       "aum_cr": 2355.46
     },
     {
       "name": "Bandhan Large Cap Fund Direct Growth",
-      "return_1y": 7.65,
-      "return_3y": 12.2,
+      "return_1y": 8.06,
+      "return_3y": 12.37,
       "aum_cr": 2473.86
     },
     {
       "name": "Nippon India Large Cap Fund Direct Growth",
-      "return_1y": 3.38,
-      "return_3y": 10.66,
+      "return_1y": 3.82,
+      "return_3y": 10.76,
       "aum_cr": 59236.23
     },
     {
       "name": "DSP Large Cap Fund Direct Growth",
-      "return_1y": 2.09,
-      "return_3y": 10.46,
+      "return_1y": 1.97,
+      "return_3y": 10.5,
       "aum_cr": 7740.28
     },
     {
@@ -598,7 +598,7 @@
   "analysis": {
     "pros": [
       "Lower expense ratio: 1%",
-      "10Y annualised returns higher than category average by 0.4%",
+      "10Y annualised returns higher than category average by 0.41%",
       "Lower base expense ratio: 0.81%"
     ],
     "cons": [
@@ -617,11 +617,11 @@
     },
     {
       "question": "How much expense ratio is charged by HDFC Large Cap Fund Direct Growth?",
-      "answer": "The term Expense Ratio used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 18 Dec 2026..."
+      "answer": "The term Expense Ratio used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 19 Dec 2026..."
     },
     {
       "question": "What is the AUM of HDFC Large Cap Fund Direct Growth?",
-      "answer": "The AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 18 Dec 2026."
+      "answer": "The AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 19 Dec 2026."
     },
     {
       "question": "How to Redeem HDFC Large Cap Fund Direct Growth?",
@@ -633,7 +633,7 @@
     },
     {
       "question": "What is the NAV of HDFC Large Cap Fund Direct Growth?",
-      "answer": "The NAV of HDFC Large Cap Fund Direct Growth is ₹1,296.97 as of 17 Dec 2026."
+      "answer": "The NAV of HDFC Large Cap Fund Direct Growth is ₹1,298.82 as of 18 Dec 2026."
     },
     {
       "question": "What is the PE and PB ratio of HDFC Large Cap Fund Direct Growth?",
