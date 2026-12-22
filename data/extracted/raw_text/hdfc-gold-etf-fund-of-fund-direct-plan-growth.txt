@@ -1,6 +1,6 @@
 Fund: HDFC Gold ETF Fund of Fund Direct Plan Growth
 Source: https://groww.in/mutual-funds/hdfc-gold-etf-fund-of-fund-direct-plan-growth
-Scraped: 2026-12-21T12:40:57.902007
+Scraped: 2026-12-22T12:28:39.940501
 ================================================================================
 
 HDFC Gold ETF Fund of Fund Direct Plan Growth - NAV, Mutual Fund Performance & Portfolio
@@ -55,8 +55,16 @@ Track Funds
 Import funds and track all investments in a single place
 Compare Funds
 More
+Bonds
+Earn fixed interest with regular payouts
+US Stocks
+Invest in US stocks and ETFs from just $1
+Credit
+Loan against securities and Personal loan
 SIP calculator
 Estimate returns on a SIP
+MTF Calculator
+Estimate interest and charges on your MTF positions
 Brokerage calculator
 Estimate charges for your trade/investment
 Margin calculator
@@ -66,8 +74,6 @@ Returns on your systematic withdrawal plan
 Pricing
 Brokerage and charges on Groww
 Blog
-Credit
-Loan against securities and Personal loan
 Search Groww....
 Ctrl+K
 Login/Sign up
@@ -76,139 +82,141 @@ Commodities
 Gold
 High Risk
 3Y annualised
--0.66%
++0.03%
 1D
+Use left and right arrow keys to step through sampled data points.
 NAV by date, 3Y range
 Date
 NAV
-20 Dec 2023
-₹19.93
-08 Jan 2024
-₹20.03
-29 Jan 2024
-₹20.06
-14 Feb 2024
-₹19.68
-04 Mar 2024
-₹20.56
-21 Mar 2024
-₹21.17
-11 Apr 2024
+21 Dec 2023
+₹20.05
+09 Jan 2024
+₹20.02
+30 Jan 2024
+₹20.05
+15 Feb 2024
+₹19.75
+05 Mar 2024
+₹20.60
+25 Mar 2024
+₹21.26
+14 Apr 2024
+₹23.14
+02 May 2024
+₹22.85
+22 May 2024
 ₹23.39
-01 May 2024
-₹22.98
-21 May 2024
-₹23.70
-06 Jun 2024
-₹23.13
-26 Jun 2024
+09 Jun 2024
+₹22.75
+27 Jun 2024
+₹23.05
+15 Jul 2024
+₹23.56
+04 Aug 2024
+₹22.22
+21 Aug 2024
+₹22.83
+09 Sep 2024
 ₹22.79
-14 Jul 2024
-₹23.36
-01 Aug 2024
-₹22.70
-20 Aug 2024
-₹22.81
-08 Sep 2024
-₹22.77
-24 Sep 2024
-₹24.00
-14 Oct 2024
+25 Sep 2024
 ₹24.11
-30 Oct 2024
-₹25.23
-21 Nov 2024
-₹24.67
-09 Dec 2024
-₹24.42
-29 Dec 2024
-₹24.20
-14 Jan 2025
-₹24.98
-02 Feb 2025
-₹26.26
-18 Feb 2025
-₹27.46
-10 Mar 2025
-₹27.20
-27 Mar 2025
+15 Oct 2024
+₹24.31
+03 Nov 2024
+₹24.90
+24 Nov 2024
+₹24.33
+10 Dec 2024
+₹24.62
+30 Dec 2024
+₹24.19
+15 Jan 2025
+₹25.15
+03 Feb 2025
+₹26.43
+19 Feb 2025
+₹27.38
+11 Mar 2025
+₹27.26
+30 Mar 2025
 ₹28.15
-20 Apr 2025
-₹30.51
-07 May 2025
-₹30.55
-26 May 2025
-₹30.00
-11 Jun 2025
-₹30.76
-30 Jun 2025
-₹30.61
-16 Jul 2025
-₹30.62
-04 Aug 2025
-₹31.56
-21 Aug 2025
-₹31.17
-10 Sep 2025
-₹34.20
-28 Sep 2025
-₹36.25
-16 Oct 2025
-₹40.78
-06 Nov 2025
-₹37.73
-25 Nov 2025
-₹39.35
-11 Dec 2025
-₹41.34
-31 Dec 2025
-₹41.70
-19 Jan 2026
-₹47.28
-08 Feb 2026
-₹48.24
-24 Feb 2026
-₹49.68
-16 Mar 2026
-₹48.37
-05 Apr 2026
-₹46.32
-23 Apr 2026
-₹46.72
-12 May 2026
-₹49.55
-01 Jun 2026
-₹48.85
-17 Jun 2026
-₹46.03
-07 Jul 2026
-₹44.16
-23 Jul 2026
-₹44.46
-11 Aug 2026
+21 Apr 2025
+₹31.14
+08 May 2025
+₹30.47
+27 May 2025
+₹30.22
+12 Jun 2025
+₹31.38
+01 Jul 2025
+₹30.65
+17 Jul 2025
+₹30.85
+05 Aug 2025
+₹31.49
+24 Aug 2025
+₹31.51
+11 Sep 2025
+₹34.43
+29 Sep 2025
+₹36.28
+19 Oct 2025
+₹39.82
+09 Nov 2025
+₹38.36
+26 Nov 2025
+₹39.32
+14 Dec 2025
+₹41.87
+01 Jan 2026
+₹42.20
+20 Jan 2026
+₹50.98
+09 Feb 2026
+₹48.41
+25 Feb 2026
+₹49.27
+17 Mar 2026
+₹48.22
+06 Apr 2026
+₹45.94
+26 Apr 2026
+₹46.88
+13 May 2026
+₹49.69
+02 Jun 2026
+₹48.17
+18 Jun 2026
+₹45.19
+08 Jul 2026
+₹44.63
+26 Jul 2026
+₹44.74
+12 Aug 2026
+₹47.32
+30 Aug 2026
+₹48.11
+17 Sep 2026
 ₹47.67
-27 Aug 2026
-₹49.37
-16 Sep 2026
-₹46.96
-05 Oct 2026
-₹45.83
-25 Oct 2026
-₹43.76
-11 Nov 2026
-₹42.51
-01 Dec 2026
-₹38.56
-17 Dec 2026
-₹38.61
+06 Oct 2026
+₹45.68
+26 Oct 2026
+₹43.61
+12 Nov 2026
+₹42.20
+02 Dec 2026
+₹39.09
+20 Dec 2026
+₹38.62
+View chart data as table
 1M
 6M
 1Y
 3Y
 5Y
 All
-NAV: 18 Dec '26
-₹38.61
+NAV: 21 Dec '26
+₹38.62
 Min. for SIP
 --
 Fund size (AUM)
@@ -254,9 +262,9 @@ Name
 10Y
 All
 Fund returns
-+24.8%
-+19.4%
-+15.1%
++24.6%
++19.6%
++15.2%
 +9.4%
 Category average (Commodities Gold)
 +26.6%
@@ -383,7 +391,7 @@ HDFC BSE REITS and Commercial Real Estate Index Fund Direct Growth
 HDFC Nifty LargeMidcap250 Plus 8 13 Yr G Sec 70 30 Index Fund Direct Growth
 About HDFC Gold ETF Fund of Fund Direct Plan Growth
 HDFC Gold ETF Fund of Fund Direct Plan Growth is a Commodities Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Gold ETF Fund of Fund Direct Plan Growth fund. The fund currently has an Asset
-HDFC Gold ETF Fund of Fund Direct Plan Growth is a Commodities Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Gold ETF Fund of Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 18 Dec 2026 is ₹38.61.
+HDFC Gold ETF Fund of Fund Direct Plan Growth is a Commodities Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Arun Agarwal is the Current Fund Manager of HDFC Gold ETF Fund of Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 21 Dec 2026 is ₹38.62.
 The HDFC Gold ETF Fund of Fund Direct Plan Growth is rated High risk.   Exit load of 1%, if redeemed within 15 days.
 ...Read more
 Investment Objective
@@ -436,11 +444,11 @@ The term
 Expense Ratio
 used for HDFC Gold ETF Fund of Fund Direct Plan Growth or any other mutual fund is the annual
 charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
-The Expense Ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth is 0.20% as of 21 Dec 2026...
+The Expense Ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth is 0.20% as of 22 Dec 2026...
 What is the AUM of HDFC Gold ETF Fund of Fund Direct Plan Growth?
 The AUM, short for
 Assets Under Management
-of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹10,098.54Cr as of 21 Dec 2026.
+of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹10,098.54Cr as of 22 Dec 2026.
 How to Redeem HDFC Gold ETF Fund of Fund Direct Plan Growth?
 If you want to sell your HDFC Gold ETF Fund of Fund Direct Plan Growth holdings, go to your holding on the app or
 web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -453,7 +461,7 @@ Lumpsum
 investment of HDFC Gold ETF Fund of Fund Direct Plan Growth based on
 your investment objective and risk tolerance.
 What is the NAV of HDFC Gold ETF Fund of Fund Direct Plan Growth?
-The NAV of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹38.61 as of 18 Dec 2026.
+The NAV of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹38.62 as of 21 Dec 2026.
 What is the PE and PB ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth?
 The
 PE ratio
@@ -504,10 +512,11 @@ Bonds
 Credit
 US Stocks
 © 2016-2026 Groww. All rights reserved.
-Version: 8.3.2
+Version: 8.3.4
 Share Market
 Indices
 F&O
+US Stocks
 Mutual Funds
 ETFs
 Funds By Groww
@@ -515,45 +524,18 @@ Calculators
 IPO
 Miscellaneous
 Top Gainers Stocks
-52 Weeks High Stocks
-Tata Motors
-NHPC
-ITC
-Wipro
-BSE
-NTPC
-Top Losers Stocks
 52 Weeks Low Stocks
-IREDA
-State Bank of India
-Adani Power
-CDSL
-Cochin Shipyard
-SJVN
-Most Traded Stocks
+Oversold Stocks
+Top Losers Stocks
 Stocks Market Calender
-Tata Steel
-Tata Power
-Bharat Heavy Electricals
-Indian Oil Corporation
-HUDCO
-SAIL
-Stocks Feed
-Suzlon Energy
-Zomato (Eternal)
-Yes Bank
-Infosys
-NBCC
-IRCTC
-Share Market Live Update
-FII DII Activity
-IRFC
-Bharat Electronics
-HDFC Bank
-Vedanta
-Reliance Power
-Jaiprakash Power Ventures
 Stocks Sectors
+Most Traded Stocks
+Stocks Screener
+Intraday
+Stocks Feed
+Breakout Stocks
+52 Weeks High Stocks
+Overbought Stocks
 NIFTY 50
 NIFTY Midcap 100
 NIFTY 100
@@ -585,135 +567,69 @@ NIFTY Fin Service
 CAC Index
 Nifty Pvt Bank
 NIFTY Bank Options
-SBI Options
-Bajaj Finance Options
-Axis Bank Options
-Hindustan Unilever Options
-NIFTY Bank Futures
-Finnifty Futures
-ITC Futures
-ICICI Bank Futures
-Biocon Futures
-Indusind Bank Futures
+Finnifty Options
 Crude Oil Mini Future Price
 Gold Petal Future Price
 Silver Micro Future Price
 Nickel Future Price
 Natural Gas Mini MCX Option Chain
 Copper MCX Option Chain
-NIFTY 50 Options
-HDFC Bank Options
-Wipro  Options
-DLF Options
-REC  Options
-Yes Bank Futures
-Zomato Futures
-Ashok Leyland Futures
-HDFC Bank Futures
-UPL Futures
-Adani Enterprises Futures
+F&O Top Gainers
+NIFTY 50 Futures
 Gold Future Price
 Natural Gas Future Price
 Zinc Future Price
 Gold MCX Option Chain
 Gold Mini MCX Option Chain
 Commodities Expiry Calendar
-Bse Sensex Options
-Tata Steel Options
-NTPC Options
-Bajaj Auto Options
-Indusind Bank Options
-Tata Motors Futures
-Infosys Futures
-Asian Paints Futures
-Lupin Futures
-Cipla Futures
-IDFC First Bank Futures
+F&O Top Losers
+NIFTY Bank Futures
 Gold Mini Future Price
 Natural Gas Mini Future Price
 Copper Future Price
 Crude Oil MCX Option Chain
 Silver MCX Option Chain
-Finnifty Options
-Infosys Options
-Asian Paints Options
-Coal India Options
-Ashok Leyland Options
-Tata Steel Futures
-BSE Sensex Futures
-Wipro Futures
-DLF Futures
-Bajaj Finance Futures
-Piramal Enterprises Futures
+NIFTY 50 Options
+Finnifty Futures
 Gold Ten Future Price
 Silver Future Price
 Aluminium Future Price
 Crude Oil Mini MCX Option Chain
 Silver Mini MCX Option Chain
-Tata Motors Options
-ITC Options
-ICICI Bank Options
-Adani Enterprises Options
-NIFTY 50 Futures
-Coal India Futures
-Axis Bank Futures
-Vedanta Futures
-Reliance Industries Futures
-Hindustan Copper Futures
+Bse Sensex Options
 Crude Oil Future Price
 Gold Guinea Future Price
 Silver Mini Future Price
 Electricity Future Price
 Natural Gas MCX Option Chain
 Zinc MCX Option Chain
-MF Screener
-Debt Mutual Funds
-Best Multicap Mutual funds
-Best Contra Mutual funds
-Best Conservative Hybrid Mutual funds
-SBI Contra Fund
-Nippon India Nifty 500 Momentum 50 Index Fund
-HDFC Balanced Advantage Fund
-Quant Mid Cap Fund
-Bank of India Small Cap Fund
-Quant Multi Asset Fund
-Nippon India
-TATA
-Bandhan
-Edelweiss
-HSBC
-Union
-Quantum
-Shriram
-Compare Mutual Funds
-Best Debt Mutual funds
-Best Large Cap Mutual funds
-Best Value Oriented Mutual funds
-Parag Parikh Flexi Cap Fund
-HDFC Mid Cap Opportunities Fund
-Motilal Oswal Nifty India Defence Index Fund
-ICICI Prudential India Opportunities Fund
+NVIDIA
+Tesla
+Take-Two Interactive Software
+Meta Platforms
+Apple
+Amazon
+Advanced Micro Devices
+Taiwan Semiconductor Manufacturing
+Anthropic
+Gold.com
+Berkshire Hathaway Class B
+JPMorgan Chase & Co
+SpaceX
+Micron Technology
+Invesco QQQ
+Bloom Energy
+Microsoft
+Google
+Sandisk
+Nike
+NFO
+Mutual Funds Categories
+Best MidCap Mutual funds
+Best Sectoral Mutual funds
+Best Aggressive Hybrid Mutual funds
+HDFC Flexi Cap Fund
 Kotak Small Cap Fund
-Canara Robeco Bluechip Equity Fund
-GrowwMF
-Motilal Oswal
-Aditya Birla
-Axis
-Bank of India
-Bajaj Finserv
-Helios
-ITI
-Trust
-MF Knowledge Centre
-Best Equity Mutual funds
-Best Small Cap Mutual funds
-Best Arbitrage Mutual funds
-Motilal Oswal Midcap Fund
-SBI Small Cap Fund
-HDFC Small Cap Fund
-Kotak Multicap Fund
-ICICI Prudential Infrastructure Fund
-Bandhan Nifty Alpha 50 Index Fund
 SBI
 Quant
 Mirae Asset
@@ -723,16 +639,13 @@ Mahindra Manulife
 Sundaram
 Samco
 Taurus
-Mutual Fund Houses
-Best Hybrid Mutual funds
-Best ELSS Mutual funds
-Best Dividend Yield Mutual funds
-Nippon India Small Cap Fund
-HDFC Flexi Cap Fund
-Tata Small Cap Fund
-Tata Ethical Fund
+MF Screener
+Debt Mutual Funds
+Best Multicap Mutual funds
+Best Contra Mutual funds
+Best Conservative Hybrid Mutual funds
+Motilal Oswal Nifty India Defence Index Fund
 Mirae Asset ELSS Tax Saver Fund
-Quant Infrastructure Fund
 HDFC
 PPFAS
 UTI
@@ -741,16 +654,13 @@ Zerodha
 Invesco
 Navi
 PGIM
-Mutual Funds Categories
-Best MidCap Mutual funds
-Best Sectoral Mutual funds
-Best Aggressive Hybrid Mutual funds
-Quant Small Cap Fund
-SBI Magnum Children's Benefit Fund
-UTI Nifty 50 Index Fund
-JM Flexicap Fund
-HSBC Small Cap Fund
-Franklin India Multi Cap Fund
+Compare Mutual Funds
+Best Debt Mutual funds
+Best Large Cap Mutual funds
+Best Value Oriented Mutual funds
+Parag Parikh Flexi Cap Fund
+Tata Small Cap Fund
+Canara Robeco Bluechip Equity Fund
 ICICI Prudential
 LIC
 Canara Robeco
@@ -759,6 +669,36 @@ Franklin Templeton
 NJ
 JM
 360 One
+MF Knowledge Centre
+Best Equity Mutual funds
+Best Small Cap Mutual funds
+Best Arbitrage Mutual funds
+Nippon India Small Cap Fund
+ICICI Prudential India Opportunities Fund
+Quant Infrastructure Fund
+Nippon India
+TATA
+Bandhan
+Edelweiss
+HSBC
+Union
+Quantum
+Shriram
+Mutual Fund Houses
+Best Hybrid Mutual funds
+Best ELSS Mutual funds
+Best Dividend Yield Mutual funds
+HDFC Mid Cap Opportunities Fund
+Tata Ethical Fund
+GrowwMF
+Motilal Oswal
+Aditya Birla
+Axis
+Bank of India
+Bajaj Finserv
+Helios
+ITI
+Trust
 International
 Silver
 Midcap
@@ -778,29 +718,41 @@ Groww
 Gold
 Sensex
 Defence
-Groww Arbitrage Fund
-Groww ELSS Tax Saver Fund
-Groww Banking & Financial Services Fund
-Groww Gold ETF FOF
-Groww Gold ETF
-Groww Short Duration Fund
-Groww Aggressive Hybrid Fund
-Groww Nifty Smallcap 250 Index Fund
-Groww Multicap Fund
-Groww Nifty India Defence ETF
-Groww Liquid Fund
-Groww Dynamic Bond Fund
-Groww Nifty Non Cyclical Consumer Index Fund
-Groww Nifty India Railways PSU Index Fund
-Groww Nifty India Railways ETF
 Groww Large Cap Fund
-Groww Overnight Fund
-Groww Nifty EV & New Age Automotive ETF FoF
-Groww Nifty 200 ETF FoF
+Groww Short Term Fund
+Groww Nifty 200 ETF FOF
+Groww Nifty Non Cyclical Consumer Index Fund
+Groww Nifty PSU Bank Fund
+Groww Gilt Fund
+Groww Multi Asset Allocation Fund
 Groww Value Fund
+Groww Liquid Fund
+Groww Nifty 500 Momentum 50 ETF FOF
+Groww Multicap Fund
+Groww Nifty Smallcap 250 Momentum Quality 100 Index Fund
+Groww Silver ETF FOF
+Groww Nifty Capital Markets ETF FoF
 Groww Nifty Total Market Index Fund
-Groww Nifty India Defence ETF FoF
-Groww Silver ETF
+Groww Overnight Fund
+Groww Nifty Private Bank Index Fund
+Groww Nifty Next 50 Index Fund
+Groww Nifty Smallcap 250 Index Fund
+Groww BSE Power ETF FOF
+Groww Multi Asset Omni FoF
+Groww Aggressive Hybrid Fund
+Groww Dynamic Term Fund
+Groww Arbitrage Fund
+Groww Money Market Fund
+Groww Nifty India Defence ETF FOF
+Groww Nifty India Internet ETF FoF
+Groww Nifty Midcap 150 Index Fund
+Groww ELSS Tax Saver Fund
+Groww Nifty EV New Age Automotive ETF FOF
+Groww Banking & Financial Services Fund
+Groww Small Cap Fund
+Groww Nifty India Railways PSU Index Fund
+Groww Nifty 50 Index Fund
+Groww BSE Hospitals ETF FoF
 SIP Calculator
 Brokerage Calculator
 RD Calculator
@@ -815,6 +767,7 @@ SWP Calculator
 Stock Average Calculator
 EPF Calculator
 TDS Calculator
+MTF Calculator
 MF Calculator
 SSY Calculator
 Income Tax Calculator
@@ -833,20 +786,15 @@ Closed IPOs
 SME IPOs
 IPO Subscription Status
 IPO Allotment Status
-NFO
-Pricing
-Trust & Safety
-Groww Digest
-Minor Demat Account
-Intraday
+Corporate Bonds
 Blog
 Investor Relations
 Invest in Gold
-Corporate Bonds
+HUF Demat Account
 Media & Press
 Gold Rates
 Invest in Silver
-HUF Demat Account
+Bonds IPO
 Careers
 Silver Rates
 Sitemap
@@ -854,7 +802,10 @@ About Us
 Help & Support
 Glossary
 NRI Demat Account
-Show More
+Pricing
+Trust & Safety
+Groww Digest
+Minor Demat Account
 Others:
 NSE
 BSE

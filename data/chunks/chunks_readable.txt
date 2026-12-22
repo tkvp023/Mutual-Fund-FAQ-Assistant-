@@ -4,7 +4,7 @@ Total chunks: 131
 --- Chunk 1 | HDFC Large Cap Fund Direct Growth | section: overview | type: overview_card ---
 Fund: HDFC Large Cap Fund Direct Growth
 Category: Equity > Large Cap
-NAV: ₹1298.817 (as of 18-Dec-2026)
+NAV: ₹1287.661 (as of 21-Dec-2026)
 AUM: ₹41,863.23 Cr
 Expense Ratio: 1.0%
 Risk: Very High (Rating: 4/5)
@@ -19,29 +19,29 @@ ISIN: INF179K01YV8
 --- Chunk 2 | HDFC Large Cap Fund Direct Growth | section: about_fund | type: about ---
 About HDFC Large Cap Fund Direct Growth
 The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Large-Cap companies.
-Strengths: Lower expense ratio: 1%; 10Y annualised returns higher than category average by 0.41%; Lower base expense ratio: 0.81%
+Strengths: Lower expense ratio: 1%; 10Y annualised returns higher than category average by 0.46%; Lower base expense ratio: 0.81%
 Weaknesses: Consistently lower annualised returns than category average for the past 1Y, 3Y and 5Y; Lower alpha: -0.36 
 The fund has generated returns lower than benchmark - NIFTY 100 Total Return Index - in the last 3Y 
 
 --- Chunk 3 | HDFC Large Cap Fund Direct Growth | section: returns | type: returns_table ---
 Returns for HDFC Large Cap Fund Direct Growth:
-  1M: | Annualised +2.47%
-  3M: | Annualised +7.99% | SIP XIRR +77.01%
-  6M: | Annualised +7.10% | SIP XIRR +26.31%
-  1Y: | Annualised +2.81% | SIP XIRR +14.32%
-  3Y: | Annualised +7.92% | SIP XIRR +5.79%
-  5Y: | Annualised +12.87% | SIP XIRR +10.75%
-  10Y: | Annualised +13.57% | SIP XIRR +13.20%
-  Since Inception: | Annualised +13.23% | SIP XIRR +13.29%
+  1M: | Annualised -0.84%
+  3M: | Annualised +6.74% | SIP XIRR +60.88%
+  6M: | Annualised +6.41% | SIP XIRR +21.41%
+  1Y: | Annualised +1.35% | SIP XIRR +12.21%
+  3Y: | Annualised +7.89% | SIP XIRR +5.17%
+  5Y: | Annualised +13.02% | SIP XIRR +10.37%
+  10Y: | Annualised +13.62% | SIP XIRR +13.02%
+  Since Inception: | Annualised +13.15% | SIP XIRR +13.16%
 Vs Category:
   Category avg 1Y: +3.66%
   Category avg 3Y: +9.40%
   Category avg 5Y: +11.46%
 Category Ranking:
-  Rank 1Y: #59 in Large Cap
-  Rank 3Y: #54 in Large Cap
+  Rank 1Y: #53 in Large Cap
+  Rank 3Y: #51 in Large Cap
   Rank 5Y: #9 in Large Cap
-  Rank 10Y: #13 in Large Cap
+  Rank 10Y: #11 in Large Cap
 
 --- Chunk 4 | HDFC Large Cap Fund Direct Growth | section: exit_load_tax | type: exit_load_tax ---
 Exit Load & Tax for HDFC Large Cap Fund Direct Growth
@@ -66,13 +66,13 @@ Lock-in: None
 
 --- Chunk 6 | HDFC Large Cap Fund Direct Growth | section: performance_ranking | type: performance_ranking ---
 Performance & Rankings for HDFC Large Cap Fund Direct Growth
-  1Y: Fund +2.81% | Category avg +3.66%
-  3Y: Fund +7.92% | Category avg +9.40%
-  5Y: Fund +12.87% | Category avg +11.46%
-  Rank 1Y: #59 in Large Cap
-  Rank 3Y: #54 in Large Cap
+  1Y: Fund +1.35% | Category avg +3.66%
+  3Y: Fund +7.89% | Category avg +9.40%
+  5Y: Fund +13.02% | Category avg +11.46%
+  Rank 1Y: #53 in Large Cap
+  Rank 3Y: #51 in Large Cap
   Rank 5Y: #9 in Large Cap
-  Rank 10Y: #13 in Large Cap
+  Rank 10Y: #11 in Large Cap
 Sharpe Ratio: 0.3700
 Alpha: -0.3600
 Beta: 0.9500
@@ -81,11 +81,11 @@ Beta: 0.9500
 Peer Comparison — HDFC Large Cap Fund Direct Growth vs Similar Funds (Large Cap)
   Fund                                                     1Y       3Y      AUM(Cr)
   --------------------------------------------------------------------------------
-  Invesco India Large Cap Fund Direct Growth          +12.21%  +13.90%    ₹2,355.46
-  Bandhan Large Cap Fund Direct Growth                 +8.06%  +12.37%    ₹2,473.86
-  Nippon India Large Cap Fund Direct Growth            +3.82%  +10.76%   ₹59,236.23
-  DSP Large Cap Fund Direct Growth                     +1.97%  +10.50%    ₹7,740.28
-  HDFC Large Cap Fund Direct Growth                    +2.81%   +7.92%   ₹41,863.23
+  Invesco India Large Cap Fund Direct Growth          +10.35%  +13.72%    ₹2,355.46
+  Bandhan Large Cap Fund Direct Growth                 +6.43%  +12.28%    ₹2,473.86
+  Nippon India Large Cap Fund Direct Growth            +2.35%  +10.98%   ₹59,236.23
+  DSP Large Cap Fund Direct Growth                     +0.80%  +10.93%    ₹7,740.28
+  HDFC Large Cap Fund Direct Growth                    +1.35%   +7.89%   ₹41,863.23
 
 --- Chunk 8 | HDFC Large Cap Fund Direct Growth | section: holdings | type: holdings_batch ---
 Portfolio Holdings for HDFC Large Cap Fund Direct Growth — Financial Sector
@@ -214,15 +214,15 @@ A: You can easily invest in HDFC Large Cap Fund Direct Growth in a hassle-free m
 
 --- Chunk 25 | HDFC Large Cap Fund Direct Growth | section: faq | type: faq ---
 Q: What kind of returns does HDFC Large Cap Fund Direct Growth provide?
-A: The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.23% since its inception.
+A: The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.15% since its inception.
 
 --- Chunk 26 | HDFC Large Cap Fund Direct Growth | section: faq | type: faq ---
 Q: How much expense ratio is charged by HDFC Large Cap Fund Direct Growth?
-A: The term Expense Ratio used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 21 Dec 2026...
+A: The term Expense Ratio used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 22 Dec 2026...
 
 --- Chunk 27 | HDFC Large Cap Fund Direct Growth | section: faq | type: faq ---
 Q: What is the AUM of HDFC Large Cap Fund Direct Growth?
-A: The AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 21 Dec 2026.
+A: The AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 22 Dec 2026.
 
 --- Chunk 28 | HDFC Large Cap Fund Direct Growth | section: faq | type: faq ---
 Q: How to Redeem HDFC Large Cap Fund Direct Growth?
@@ -234,7 +234,7 @@ A: You can select either SIP or Lumpsum investment of HDFC Large Cap Fund Direct
 
 --- Chunk 30 | HDFC Large Cap Fund Direct Growth | section: faq | type: faq ---
 Q: What is the NAV of HDFC Large Cap Fund Direct Growth?
-A: The NAV of HDFC Large Cap Fund Direct Growth is ₹1,298.82 as of 18 Dec 2026.
+A: The NAV of HDFC Large Cap Fund Direct Growth is ₹1,287.66 as of 21 Dec 2026.
 
 --- Chunk 31 | HDFC Large Cap Fund Direct Growth | section: faq | type: faq ---
 Q: What is the PE and PB ratio of HDFC Large Cap Fund Direct Growth?
@@ -243,7 +243,7 @@ A: The PE ratio ratio of HDFC Large Cap Fund Direct Growth is determined by divi
 --- Chunk 32 | HDFC Small Cap Fund Direct Growth | section: overview | type: overview_card ---
 Fund: HDFC Small Cap Fund Direct Growth
 Category: Equity > Small Cap
-NAV: ₹157.078 (as of 18-Dec-2026)
+NAV: ₹155.428 (as of 21-Dec-2026)
 AUM: ₹40,825.89 Cr
 Expense Ratio: 0.79%
 Risk: Very High (Rating: 2/5)
@@ -263,23 +263,23 @@ Weaknesses: 3Y and 5Y annualised returns lower than category average; Low rating
 
 --- Chunk 34 | HDFC Small Cap Fund Direct Growth | section: returns | type: returns_table ---
 Returns for HDFC Small Cap Fund Direct Growth:
-  1M: | Annualised +1.57%
-  3M: | Annualised -2.33% | SIP XIRR +17.21%
-  6M: | Annualised -0.13% | SIP XIRR -0.12%
-  1Y: | Annualised +0.60% | SIP XIRR +4.52%
-  3Y: | Annualised +6.95% | SIP XIRR +2.94%
-  5Y: | Annualised +13.97% | SIP XIRR +11.34%
-  10Y: | Annualised +17.91% | SIP XIRR +17.07%
-  Since Inception: | Annualised +17.81% | SIP XIRR +17.66%
+  1M: | Annualised -0.51%
+  3M: | Annualised -3.20% | SIP XIRR +7.52%
+  6M: | Annualised -1.98% | SIP XIRR -4.06%
+  1Y: | Annualised -1.37% | SIP XIRR +2.32%
+  3Y: | Annualised +6.96% | SIP XIRR +2.21%
+  5Y: | Annualised +14.35% | SIP XIRR +10.87%
+  10Y: | Annualised +17.99% | SIP XIRR +16.85%
+  Since Inception: | Annualised +17.71% | SIP XIRR +17.51%
 Vs Category:
   Category avg 1Y: +16.59%
   Category avg 3Y: +12.15%
   Category avg 5Y: +16.05%
 Category Ranking:
-  Rank 1Y: #49 in Small Cap
-  Rank 3Y: #35 in Small Cap
-  Rank 5Y: #18 in Small Cap
-  Rank 10Y: #7 in Small Cap
+  Rank 1Y: #44 in Small Cap
+  Rank 3Y: #31 in Small Cap
+  Rank 5Y: #16 in Small Cap
+  Rank 10Y: #6 in Small Cap
 
 --- Chunk 35 | HDFC Small Cap Fund Direct Growth | section: exit_load_tax | type: exit_load_tax ---
 Exit Load & Tax for HDFC Small Cap Fund Direct Growth
@@ -305,13 +305,13 @@ Lock-in: None
 
 --- Chunk 37 | HDFC Small Cap Fund Direct Growth | section: performance_ranking | type: performance_ranking ---
 Performance & Rankings for HDFC Small Cap Fund Direct Growth
-  1Y: Fund +0.60% | Category avg +16.59%
-  3Y: Fund +6.95% | Category avg +12.15%
-  5Y: Fund +13.97% | Category avg +16.05%
-  Rank 1Y: #49 in Small Cap
-  Rank 3Y: #35 in Small Cap
-  Rank 5Y: #18 in Small Cap
-  Rank 10Y: #7 in Small Cap
+  1Y: Fund -1.37% | Category avg +16.59%
+  3Y: Fund +6.96% | Category avg +12.15%
+  5Y: Fund +14.35% | Category avg +16.05%
+  Rank 1Y: #44 in Small Cap
+  Rank 3Y: #31 in Small Cap
+  Rank 5Y: #16 in Small Cap
+  Rank 10Y: #6 in Small Cap
 Sharpe Ratio: 0.2000
 Alpha: -1.4900
 Beta: 0.7700
@@ -320,11 +320,11 @@ Beta: 0.7700
 Peer Comparison — HDFC Small Cap Fund Direct Growth vs Similar Funds (Small Cap)
   Fund                                                     1Y       3Y      AUM(Cr)
   --------------------------------------------------------------------------------
-  Invesco India Small Cap Fund Direct Growth          +29.82%  +21.20%   ₹19,297.84
-  ITI Small Cap Fund Direct Growth                    +29.86%  +19.48%    ₹3,936.31
-  Bandhan Small Cap Fund Direct Growth                +13.82%  +18.16%   ₹38,707.51
-  Quant Small Cap Fund Direct Plan Growth             +15.72%  +11.98%   ₹35,265.52
-  Nippon India Small Cap Fund Direct Growth           +12.93%  +11.00%   ₹82,507.19
+  Invesco India Small Cap Fund Direct Growth          +27.21%  +21.36%   ₹19,297.84
+  ITI Small Cap Fund Direct Growth                    +26.82%  +19.57%    ₹3,936.31
+  Bandhan Small Cap Fund Direct Growth                +11.44%  +18.24%   ₹38,707.51
+  Quant Small Cap Fund Direct Plan Growth             +13.18%  +11.91%   ₹35,265.52
+  Nippon India Small Cap Fund Direct Growth           +11.06%  +11.12%   ₹82,507.19
 
 --- Chunk 39 | HDFC Small Cap Fund Direct Growth | section: holdings | type: holdings_batch ---
 Portfolio Holdings for HDFC Small Cap Fund Direct Growth — Unspecified Sector
@@ -503,15 +503,15 @@ A: You can easily invest in HDFC Small Cap Fund Direct Growth in a hassle-free m
 
 --- Chunk 58 | HDFC Small Cap Fund Direct Growth | section: faq | type: faq ---
 Q: What kind of returns does HDFC Small Cap Fund Direct Growth provide?
-A: The HDFC Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 17.81% since its inception.
+A: The HDFC Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 17.71% since its inception.
 
 --- Chunk 59 | HDFC Small Cap Fund Direct Growth | section: faq | type: faq ---
 Q: How much expense ratio is charged by HDFC Small Cap Fund Direct Growth?
-A: The term Expense Ratio used for HDFC Small Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.79% as of 21 Dec 2026...
+A: The term Expense Ratio used for HDFC Small Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.79% as of 22 Dec 2026...
 
 --- Chunk 60 | HDFC Small Cap Fund Direct Growth | section: faq | type: faq ---
 Q: What is the AUM of HDFC Small Cap Fund Direct Growth?
-A: The AUM, short for Assets Under Management of HDFC Small Cap Fund Direct Growth is ₹40,825.89Cr as of 21 Dec 2026.
+A: The AUM, short for Assets Under Management of HDFC Small Cap Fund Direct Growth is ₹40,825.89Cr as of 22 Dec 2026.
 
 --- Chunk 61 | HDFC Small Cap Fund Direct Growth | section: faq | type: faq ---
 Q: How to Redeem HDFC Small Cap Fund Direct Growth?
@@ -523,7 +523,7 @@ A: You can select either SIP or Lumpsum investment of HDFC Small Cap Fund Direct
 
 --- Chunk 63 | HDFC Small Cap Fund Direct Growth | section: faq | type: faq ---
 Q: What is the NAV of HDFC Small Cap Fund Direct Growth?
-A: The NAV of HDFC Small Cap Fund Direct Growth is ₹157.08 as of 18 Dec 2026.
+A: The NAV of HDFC Small Cap Fund Direct Growth is ₹155.43 as of 21 Dec 2026.
 
 --- Chunk 64 | HDFC Small Cap Fund Direct Growth | section: faq | type: faq ---
 Q: What is the PE and PB ratio of HDFC Small Cap Fund Direct Growth?
@@ -532,7 +532,7 @@ A: The PE ratio ratio of HDFC Small Cap Fund Direct Growth is determined by divi
 --- Chunk 65 | HDFC Mid Cap Fund Direct Growth | section: overview | type: overview_card ---
 Fund: HDFC Mid Cap Fund Direct Growth
 Category: Equity > Mid Cap
-NAV: ₹235.822 (as of 18-Dec-2026)
+NAV: ₹232.951 (as of 21-Dec-2026)
 AUM: ₹109,847.79 Cr
 Expense Ratio: 0.73%
 Risk: Very High (Rating: 4/5)
@@ -553,23 +553,23 @@ Weaknesses: 3Y and 5Y annualised returns lower than category average
 
 --- Chunk 67 | HDFC Mid Cap Fund Direct Growth | section: returns | type: returns_table ---
 Returns for HDFC Mid Cap Fund Direct Growth:
-  1M: | Annualised +3.15%
-  3M: | Annualised +1.91% | SIP XIRR +50.99%
-  6M: | Annualised +4.52% | SIP XIRR +13.52%
-  1Y: | Annualised +6.16% | SIP XIRR +12.03%
-  3Y: | Annualised +13.60% | SIP XIRR +9.71%
-  5Y: | Annualised +19.67% | SIP XIRR +17.51%
-  10Y: | Annualised +18.20% | SIP XIRR +19.40%
-  Since Inception: | Annualised +19.85% | SIP XIRR +19.37%
+  1M: | Annualised +0.19%
+  3M: | Annualised +0.99% | SIP XIRR +34.88%
+  6M: | Annualised +2.85% | SIP XIRR +7.95%
+  1Y: | Annualised +3.91% | SIP XIRR +9.22%
+  3Y: | Annualised +13.99% | SIP XIRR +8.81%
+  5Y: | Annualised +19.88% | SIP XIRR +16.95%
+  10Y: | Annualised +18.26% | SIP XIRR +19.15%
+  Since Inception: | Annualised +19.73% | SIP XIRR +19.20%
 Vs Category:
   Category avg 1Y: +8.18%
   Category avg 3Y: +12.56%
   Category avg 5Y: +15.93%
 Category Ranking:
-  Rank 1Y: #27 in Mid Cap
-  Rank 3Y: #16 in Mid Cap
+  Rank 1Y: #24 in Mid Cap
+  Rank 3Y: #12 in Mid Cap
   Rank 5Y: #4 in Mid Cap
-  Rank 10Y: #8 in Mid Cap
+  Rank 10Y: #6 in Mid Cap
 
 --- Chunk 68 | HDFC Mid Cap Fund Direct Growth | section: exit_load_tax | type: exit_load_tax ---
 Exit Load & Tax for HDFC Mid Cap Fund Direct Growth
@@ -592,13 +592,13 @@ Lock-in: None
 
 --- Chunk 70 | HDFC Mid Cap Fund Direct Growth | section: performance_ranking | type: performance_ranking ---
 Performance & Rankings for HDFC Mid Cap Fund Direct Growth
-  1Y: Fund +6.16% | Category avg +8.18%
-  3Y: Fund +13.60% | Category avg +12.56%
-  5Y: Fund +19.67% | Category avg +15.93%
-  Rank 1Y: #27 in Mid Cap
-  Rank 3Y: #16 in Mid Cap
+  1Y: Fund +3.91% | Category avg +8.18%
+  3Y: Fund +13.99% | Category avg +12.56%
+  5Y: Fund +19.88% | Category avg +15.93%
+  Rank 1Y: #24 in Mid Cap
+  Rank 3Y: #12 in Mid Cap
   Rank 5Y: #4 in Mid Cap
-  Rank 10Y: #8 in Mid Cap
+  Rank 10Y: #6 in Mid Cap
 Sharpe Ratio: 0.6500
 Alpha: 3.1000
 Beta: 0.8600
@@ -607,11 +607,11 @@ Beta: 0.8600
 Peer Comparison — HDFC Mid Cap Fund Direct Growth vs Similar Funds (Mid Cap)
   Fund                                                     1Y       3Y      AUM(Cr)
   --------------------------------------------------------------------------------
-  Invesco India Mid Cap Fund Direct Growth            +19.02%  +23.13%   ₹18,790.41
-  HSBC Midcap Fund Direct Growth                      +24.38%  +20.16%   ₹18,512.78
-  WhiteOak Capital Mid Cap Fund Direct Growth         +14.75%  +18.04%    ₹8,759.60
+  Invesco India Mid Cap Fund Direct Growth            +16.94%  +23.60%   ₹18,790.41
+  HSBC Midcap Fund Direct Growth                      +20.75%  +20.43%   ₹18,512.78
+  WhiteOak Capital Mid Cap Fund Direct Growth         +12.42%  +18.42%    ₹8,759.60
   Edelweiss Mid Cap Direct Plan Growth                 +7.32%  +16.13%   ₹20,753.35
-  Nippon India Growth Mid Cap Fund Direct Growth       +9.84%  +13.62%   ₹53,832.19
+  Nippon India Growth Mid Cap Fund Direct Growth       +7.26%  +13.69%   ₹53,832.19
 
 --- Chunk 72 | HDFC Mid Cap Fund Direct Growth | section: holdings | type: holdings_batch ---
 Portfolio Holdings for HDFC Mid Cap Fund Direct Growth — Unspecified Sector
@@ -768,15 +768,15 @@ A: You can easily invest in HDFC Mid Cap Fund Direct Growth in a hassle-free man
 
 --- Chunk 89 | HDFC Mid Cap Fund Direct Growth | section: faq | type: faq ---
 Q: What kind of returns does HDFC Mid Cap Fund Direct Growth provide?
-A: The HDFC Mid Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 19.85% since its inception.
+A: The HDFC Mid Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 19.73% since its inception.
 
 --- Chunk 90 | HDFC Mid Cap Fund Direct Growth | section: faq | type: faq ---
 Q: How much expense ratio is charged by HDFC Mid Cap Fund Direct Growth?
-A: The term Expense Ratio used for HDFC Mid Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.73% as of 21 Dec 2026...
+A: The term Expense Ratio used for HDFC Mid Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.73% as of 22 Dec 2026...
 
 --- Chunk 91 | HDFC Mid Cap Fund Direct Growth | section: faq | type: faq ---
 Q: What is the AUM of HDFC Mid Cap Fund Direct Growth?
-A: The AUM, short for Assets Under Management of HDFC Mid Cap Fund Direct Growth is ₹1,09,847.79Cr as of 21 Dec 2026.
+A: The AUM, short for Assets Under Management of HDFC Mid Cap Fund Direct Growth is ₹1,09,847.79Cr as of 22 Dec 2026.
 
 --- Chunk 92 | HDFC Mid Cap Fund Direct Growth | section: faq | type: faq ---
 Q: How to Redeem HDFC Mid Cap Fund Direct Growth?
@@ -788,7 +788,7 @@ A: You can select either SIP or Lumpsum investment of HDFC Mid Cap Fund Direct G
 
 --- Chunk 94 | HDFC Mid Cap Fund Direct Growth | section: faq | type: faq ---
 Q: What is the NAV of HDFC Mid Cap Fund Direct Growth?
-A: The NAV of HDFC Mid Cap Fund Direct Growth is ₹235.82 as of 18 Dec 2026.
+A: The NAV of HDFC Mid Cap Fund Direct Growth is ₹232.95 as of 21 Dec 2026.
 
 --- Chunk 95 | HDFC Mid Cap Fund Direct Growth | section: faq | type: faq ---
 Q: What is the PE and PB ratio of HDFC Mid Cap Fund Direct Growth?
@@ -797,7 +797,7 @@ A: The PE ratio ratio of HDFC Mid Cap Fund Direct Growth is determined by dividi
 --- Chunk 96 | HDFC Silver ETF FoF Direct Growth | section: overview | type: overview_card ---
 Fund: HDFC Silver ETF FoF Direct Growth
 Category: Commodities > Silver
-NAV: ₹24.2236 (as of 18-Dec-2026)
+NAV: ₹24.3664 (as of 21-Dec-2026)
 AUM: ₹3,222.10 Cr
 Expense Ratio: 0.22%
 Risk: Very High (Rating: 4/5)
@@ -817,18 +817,18 @@ Weaknesses: Consistently lower annualised returns than category average for the 
 
 --- Chunk 98 | HDFC Silver ETF FoF Direct Growth | section: returns | type: returns_table ---
 Returns for HDFC Silver ETF FoF Direct Growth:
-  1M: | Annualised -9.62%
-  3M: | Annualised -37.35% | SIP XIRR -80.07%
-  6M: | Annualised -38.99% | SIP XIRR -71.33%
-  1Y: | Annualised -27.91% | SIP XIRR -57.47%
-  3Y: | Annualised +23.89% | SIP XIRR +14.77%
-  Since Inception: | Annualised +24.04% | SIP XIRR +18.63%
+  1M: | Annualised -2.85%
+  3M: | Annualised -36.43% | SIP XIRR -76.90%
+  6M: | Annualised -36.26% | SIP XIRR -69.31%
+  1Y: | Annualised -26.98% | SIP XIRR -56.21%
+  3Y: | Annualised +23.98% | SIP XIRR +15.11%
+  Since Inception: | Annualised +24.16% | SIP XIRR +18.86%
 Vs Category:
   Category avg 1Y: -24.70%
   Category avg 3Y: +25.55%
 Category Ranking:
-  Rank 1Y: #10 in Silver
-  Rank 3Y: #6 in Silver
+  Rank 1Y: #6 in Silver
+  Rank 3Y: #3 in Silver
 
 --- Chunk 99 | HDFC Silver ETF FoF Direct Growth | section: exit_load_tax | type: exit_load_tax ---
 Exit Load & Tax for HDFC Silver ETF FoF Direct Growth
@@ -855,10 +855,10 @@ Lock-in: None
 
 --- Chunk 101 | HDFC Silver ETF FoF Direct Growth | section: performance_ranking | type: performance_ranking ---
 Performance & Rankings for HDFC Silver ETF FoF Direct Growth
-  1Y: Fund -27.91% | Category avg -24.70%
-  3Y: Fund +23.89% | Category avg +25.55%
-  Rank 1Y: #10 in Silver
-  Rank 3Y: #6 in Silver
+  1Y: Fund -26.98% | Category avg -24.70%
+  3Y: Fund +23.98% | Category avg +25.55%
+  Rank 1Y: #6 in Silver
+  Rank 3Y: #3 in Silver
 Sharpe Ratio: 0.5800
 Alpha: -0.2600
 Beta: 0.9100
@@ -893,15 +893,15 @@ A: You can easily invest in HDFC Silver ETF FoF Direct Growth in a hassle-free m
 
 --- Chunk 107 | HDFC Silver ETF FoF Direct Growth | section: faq | type: faq ---
 Q: What kind of returns does HDFC Silver ETF FoF Direct Growth provide?
-A: The HDFC Silver ETF FoF Direct Growth has been there from 28 Oct 2022 and the average annual returns provided by this fund is 24.04% since its inception.
+A: The HDFC Silver ETF FoF Direct Growth has been there from 28 Oct 2022 and the average annual returns provided by this fund is 24.16% since its inception.
 
 --- Chunk 108 | HDFC Silver ETF FoF Direct Growth | section: faq | type: faq ---
 Q: How much expense ratio is charged by HDFC Silver ETF FoF Direct Growth?
-A: The term Expense Ratio used for HDFC Silver ETF FoF Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Silver ETF FoF Direct Growth is 0.22% as of 21 Dec 2026...
+A: The term Expense Ratio used for HDFC Silver ETF FoF Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Silver ETF FoF Direct Growth is 0.22% as of 22 Dec 2026...
 
 --- Chunk 109 | HDFC Silver ETF FoF Direct Growth | section: faq | type: faq ---
 Q: What is the AUM of HDFC Silver ETF FoF Direct Growth?
-A: The AUM, short for Assets Under Management of HDFC Silver ETF FoF Direct Growth is ₹3,222.10Cr as of 21 Dec 2026.
+A: The AUM, short for Assets Under Management of HDFC Silver ETF FoF Direct Growth is ₹3,222.10Cr as of 22 Dec 2026.
 
 --- Chunk 110 | HDFC Silver ETF FoF Direct Growth | section: faq | type: faq ---
 Q: How to Redeem HDFC Silver ETF FoF Direct Growth?
@@ -913,7 +913,7 @@ A: You can select either SIP or Lumpsum investment of HDFC Silver ETF FoF Direct
 
 --- Chunk 112 | HDFC Silver ETF FoF Direct Growth | section: faq | type: faq ---
 Q: What is the NAV of HDFC Silver ETF FoF Direct Growth?
-A: The NAV of HDFC Silver ETF FoF Direct Growth is ₹24.22 as of 18 Dec 2026.
+A: The NAV of HDFC Silver ETF FoF Direct Growth is ₹24.37 as of 21 Dec 2026.
 
 --- Chunk 113 | HDFC Silver ETF FoF Direct Growth | section: faq | type: faq ---
 Q: What is the PE and PB ratio of HDFC Silver ETF FoF Direct Growth?
@@ -922,7 +922,7 @@ A: The PE ratio ratio of HDFC Silver ETF FoF Direct Growth is determined by divi
 --- Chunk 114 | HDFC Gold ETF Fund of Fund Direct Plan Growth | section: overview | type: overview_card ---
 Fund: HDFC Gold ETF Fund of Fund Direct Plan Growth
 Category: Commodities > Gold
-NAV: ₹38.613 (as of 18-Dec-2026)
+NAV: ₹38.6233 (as of 21-Dec-2026)
 AUM: ₹10,098.54 Cr
 Expense Ratio: 0.2%
 Risk: High (Rating: 3/5)
@@ -942,23 +942,23 @@ Weaknesses: Consistently lower annualised returns than category average for the 
 
 --- Chunk 116 | HDFC Gold ETF Fund of Fund Direct Plan Growth | section: returns | type: returns_table ---
 Returns for HDFC Gold ETF Fund of Fund Direct Plan Growth:
-  1M: | Annualised -4.82%
-  3M: | Annualised -19.00% | SIP XIRR -49.71%
-  6M: | Annualised -16.12% | SIP XIRR -38.11%
-  1Y: | Annualised -6.95% | SIP XIRR -26.33%
-  3Y: | Annualised +24.82% | SIP XIRR +17.27%
-  5Y: | Annualised +19.39% | SIP XIRR +20.32%
-  10Y: | Annualised +15.14% | SIP XIRR +17.04%
-  Since Inception: | Annualised +9.36% | SIP XIRR +14.03%
+  1M: | Annualised +0.97%
+  3M: | Annualised -18.47% | SIP XIRR -47.44%
+  6M: | Annualised -14.54% | SIP XIRR -37.07%
+  1Y: | Annualised -6.74% | SIP XIRR -25.91%
+  3Y: | Annualised +24.65% | SIP XIRR +17.20%
+  5Y: | Annualised +19.64% | SIP XIRR +20.27%
+  10Y: | Annualised +15.15% | SIP XIRR +17.02%
+  Since Inception: | Annualised +9.36% | SIP XIRR +14.02%
 Vs Category:
   Category avg 1Y: -5.48%
   Category avg 3Y: +26.58%
   Category avg 5Y: +20.40%
 Category Ranking:
   Rank 1Y: #17 in Gold
-  Rank 3Y: #8 in Gold
-  Rank 5Y: #5 in Gold
-  Rank 10Y: #4 in Gold
+  Rank 3Y: #5 in Gold
+  Rank 5Y: #7 in Gold
+  Rank 10Y: #2 in Gold
 
 --- Chunk 117 | HDFC Gold ETF Fund of Fund Direct Plan Growth | section: exit_load_tax | type: exit_load_tax ---
 Exit Load & Tax for HDFC Gold ETF Fund of Fund Direct Plan Growth
@@ -984,13 +984,13 @@ Lock-in: None
 
 --- Chunk 119 | HDFC Gold ETF Fund of Fund Direct Plan Growth | section: performance_ranking | type: performance_ranking ---
 Performance & Rankings for HDFC Gold ETF Fund of Fund Direct Plan Growth
-  1Y: Fund -6.95% | Category avg -5.48%
-  3Y: Fund +24.82% | Category avg +26.58%
-  5Y: Fund +19.39% | Category avg +20.40%
+  1Y: Fund -6.74% | Category avg -5.48%
+  3Y: Fund +24.65% | Category avg +26.58%
+  5Y: Fund +19.64% | Category avg +20.40%
   Rank 1Y: #17 in Gold
-  Rank 3Y: #8 in Gold
-  Rank 5Y: #5 in Gold
-  Rank 10Y: #4 in Gold
+  Rank 3Y: #5 in Gold
+  Rank 5Y: #7 in Gold
+  Rank 10Y: #2 in Gold
 Sharpe Ratio: 0.8900
 Alpha: 0.0900
 Beta: 0.9200
@@ -1029,11 +1029,11 @@ A: The HDFC Gold ETF Fund of Fund Direct Plan Growth has been there from 01 Jan 
 
 --- Chunk 126 | HDFC Gold ETF Fund of Fund Direct Plan Growth | section: faq | type: faq ---
 Q: How much expense ratio is charged by HDFC Gold ETF Fund of Fund Direct Plan Growth?
-A: The term Expense Ratio used for HDFC Gold ETF Fund of Fund Direct Plan Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth is 0.20% as of 21 Dec 2026...
+A: The term Expense Ratio used for HDFC Gold ETF Fund of Fund Direct Plan Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth is 0.20% as of 22 Dec 2026...
 
 --- Chunk 127 | HDFC Gold ETF Fund of Fund Direct Plan Growth | section: faq | type: faq ---
 Q: What is the AUM of HDFC Gold ETF Fund of Fund Direct Plan Growth?
-A: The AUM, short for Assets Under Management of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹10,098.54Cr as of 21 Dec 2026.
+A: The AUM, short for Assets Under Management of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹10,098.54Cr as of 22 Dec 2026.
 
 --- Chunk 128 | HDFC Gold ETF Fund of Fund Direct Plan Growth | section: faq | type: faq ---
 Q: How to Redeem HDFC Gold ETF Fund of Fund Direct Plan Growth?
@@ -1045,7 +1045,7 @@ A: You can select either SIP or Lumpsum investment of HDFC Gold ETF Fund of Fund
 
 --- Chunk 130 | HDFC Gold ETF Fund of Fund Direct Plan Growth | section: faq | type: faq ---
 Q: What is the NAV of HDFC Gold ETF Fund of Fund Direct Plan Growth?
-A: The NAV of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹38.61 as of 18 Dec 2026.
+A: The NAV of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹38.62 as of 21 Dec 2026.
 
 --- Chunk 131 | HDFC Gold ETF Fund of Fund Direct Plan Growth | section: faq | type: faq ---
 Q: What is the PE and PB ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth?

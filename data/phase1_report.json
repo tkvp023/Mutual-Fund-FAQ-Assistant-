@@ -1,8 +1,8 @@
 {
   "phase": "Phase 1: Web Scraping & Content Extraction",
-  "start_time": "2026-12-21T12:40:11.764866",
-  "end_time": "2026-12-21T12:40:57.034288",
-  "duration_seconds": 45.3,
+  "start_time": "2026-12-22T12:27:45.948456",
+  "end_time": "2026-12-22T12:28:38.811865",
+  "duration_seconds": 52.9,
   "scraping": {
     "total_urls": 5,
     "successful": 5,
@@ -15,8 +15,8 @@
       {
         "fund_name": "HDFC Gold ETF Fund of Fund Direct Plan Growth",
         "source_url": "https://groww.in/mutual-funds/hdfc-gold-etf-fund-of-fund-direct-plan-growth",
-        "raw_text_length": 20406,
-        "nav_data": 38.613,
+        "raw_text_length": 19753,
+        "nav_data": 38.6233,
         "returns_found": 10,
         "holdings_found": 3,
         "faqs_found": 8
@@ -24,8 +24,8 @@
       {
         "fund_name": "HDFC Large Cap Fund Direct Growth",
         "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-        "raw_text_length": 23583,
-        "nav_data": 1298.817,
+        "raw_text_length": 23209,
+        "nav_data": 1287.661,
         "returns_found": 10,
         "holdings_found": 50,
         "faqs_found": 8
@@ -33,8 +33,8 @@
       {
         "fund_name": "HDFC Small Cap Fund Direct Growth",
         "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-        "raw_text_length": 26242,
-        "nav_data": 157.078,
+        "raw_text_length": 25874,
+        "nav_data": 155.428,
         "returns_found": 10,
         "holdings_found": 90,
         "faqs_found": 8
@@ -42,8 +42,8 @@
       {
         "fund_name": "HDFC Silver ETF FoF Direct Growth",
         "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth",
-        "raw_text_length": 20565,
-        "nav_data": 24.2236,
+        "raw_text_length": 19909,
+        "nav_data": 24.3664,
         "returns_found": 8,
         "holdings_found": 3,
         "faqs_found": 8
@@ -51,8 +51,8 @@
       {
         "fund_name": "HDFC Mid Cap Fund Direct Growth",
         "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-        "raw_text_length": 24860,
-        "nav_data": 235.822,
+        "raw_text_length": 24497,
+        "nav_data": 232.951,
         "returns_found": 10,
         "holdings_found": 78,
         "faqs_found": 8
