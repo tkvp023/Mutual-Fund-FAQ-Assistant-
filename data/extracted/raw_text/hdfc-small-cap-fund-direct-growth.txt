@@ -1,19 +1,1272 @@
-Fund: Welcome to Groww
+Fund: HDFC Small Cap Fund Direct Growth
 Source: https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth
-Scraped: 2026-12-23T12:03:10.033247
+Scraped: 2026-12-24T12:11:16.470437
 ================================================================================
 
-Log in to your account
-Simple, Free
-Investing.
+HDFC Small Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio
+Stocks
+Invest in Stocks
+Invest in stocks, ETFs, IPOs with fast orders. Track returns on your stock holdings and view real-time P&L on your positions.
+Intraday
+Monitor top intraday performers in real time
+ETF Screener
+Get the best of Mutual Funds and flexibility of Stocks
+IPO
+Track upcoming and ongoing IPOs
+MTFs
+Buy now, pay later
+Stock Screener
+Filter based on RSI, PE ratio and more
+Stock Events
+Dividends, bonus, buybacks and more
+Demat Account
+Begin your stock market journey
+Share Market Today
+Live news updates from stock market
 F&O
-Welcome to Groww
-Continue with Google
-Or
-Your Email Address
-Continue
-By proceeding, I agree to
-T&C
+Trade in Futures & Options
+Trade in F&O using the terminal. View charts, indicators, track your orders , P&L and watchlists in a single space
+Indices
+Track markets across the globe
+Terminal
+Track charts, orders, positions, watchlists in one place
+Option chain
+Analyse chains, view payoffs, create baskets
+Pledge
+Get extra balance for trading
+Commodities
+Trade in Crude Oil, Gold, Silver and more
+API trading
+Set up and execute trades through our API
+Mutual Funds
+Invest in Mutual Funds
+Invest in direct mutual funds at zero charges via lump sump investments or SIPs
+Mutual Fund Houses
+Know about AMCs, funds, fund managers
+NFO’s
+Track all active NFOs in one place
+Mutual Funds by Groww
+Mutual funds by Groww designed for your investment goals
+Start SIP
+Build long-term wealth through disciplined monthly investing.
+Mutual Funds screener
+Filter funds based on risk, fund size and more
+Track Funds
+Import funds and track all investments in a single place
+Compare Funds
+More
+Bonds
+Earn fixed interest with regular payouts
+US Stocks
+Invest in US stocks and ETFs from just $1
+Credit
+Loan against securities and Personal loan
+SIP calculator
+Estimate returns on a SIP
+MTF Calculator
+Estimate interest and charges on your MTF positions
+Brokerage calculator
+Estimate charges for your trade/investment
+Margin calculator
+Estimate balance needed to buy/sell a stock
+SWP calculator
+Returns on your systematic withdrawal plan
+Pricing
+Brokerage and charges on Groww
+Blog
+Search Groww....
+Ctrl+K
+Login/Sign up
+HDFC Small Cap Fund Direct Growth
+Equity
+Small Cap
+Very High Risk
+3Y annualised
++0.49%
+1D
+Use left and right arrow keys to step through sampled data points.
+NAV by date, 3Y range
+Date
+NAV
+25 Dec 2023
+₹127.96
+11 Jan 2024
+₹132.88
+31 Jan 2024
+₹136.90
+19 Feb 2024
+₹136.78
+06 Mar 2024
+₹134.52
+27 Mar 2024
+₹132.27
+15 Apr 2024
+₹137.83
+06 May 2024
+₹137.47
+23 May 2024
+₹141.50
+11 Jun 2024
+₹146.34
+30 Jun 2024
+₹151.48
+18 Jul 2024
+₹150.82
+05 Aug 2024
+₹150.56
+25 Aug 2024
+₹159.11
+10 Sep 2024
+₹160.67
+29 Sep 2024
+₹160.25
+16 Oct 2024
+₹159.66
+05 Nov 2024
+₹160.95
+25 Nov 2024
+₹155.40
+12 Dec 2024
+₹163.46
+31 Dec 2024
+₹158.76
+19 Jan 2025
+₹150.64
+04 Feb 2025
+₹146.18
+23 Feb 2025
+₹134.77
+12 Mar 2025
+₹128.81
+01 Apr 2025
+₹138.12
+22 Apr 2025
+₹143.21
+12 May 2025
+₹144.82
+28 May 2025
+₹153.31
+16 Jun 2025
+₹155.62
+02 Jul 2025
+₹161.61
+21 Jul 2025
+₹162.89
+06 Aug 2025
+₹158.57
+27 Aug 2025
+₹158.68
+14 Sep 2025
+₹163.29
+02 Oct 2025
+₹160.87
+22 Oct 2025
+₹162.46
+11 Nov 2025
+₹163.35
+27 Nov 2025
+₹160.65
+16 Dec 2025
+₹156.50
+04 Jan 2026
+₹159.67
+22 Jan 2026
+₹148.82
+10 Feb 2026
+₹157.94
+01 Mar 2026
+₹150.04
+18 Mar 2026
+₹140.19
+08 Apr 2026
+₹145.59
+27 Apr 2026
+₹151.64
+17 May 2026
+₹149.37
+03 Jun 2026
+₹152.20
+22 Jun 2026
+₹158.00
+09 Jul 2026
+₹160.27
+28 Jul 2026
+₹161.02
+13 Aug 2026
+₹162.28
+01 Sep 2026
+₹160.42
+20 Sep 2026
+₹160.56
+08 Oct 2026
+₹154.45
+27 Oct 2026
+₹150.90
+16 Nov 2026
+₹155.89
+03 Dec 2026
+₹156.46
+22 Dec 2026
+₹155.87
+View chart data as table
+1M
+6M
+1Y
+3Y
+5Y
+All
+NAV: 23 Dec '26
+₹155.87
+Min. for SIP
+₹100
+Fund size (AUM)
+₹40,825.89 Cr
+Expense ratio
+0.78%
+Rating
+Return calculator
+Monthly SIP
+One time
+Monthly investment
+₹100
+Over the past
+Total investment
+Would've become
+Historic returns
+Returns
+1 year
+₹1,200
+₹1,216
++1.33%
+3 years
+₹3,600
+₹3,727
++3.53%
+5 years
+₹6,000
+₹7,837
++30.62%
+10 years
+₹12,000
+₹28,722
++139.35%
+Holdings (90)
+Name
+Sector
+Instruments
+Assets
+Repo
+Unspecified
+Repo
+8.99%
+Firstsource Solutions Ltd
+Industrials
+Equity
+4.00%
+Aster DM Healthcare Ltd
+Healthcare
+Equity
+3.70%
+Gabriel India Ltd
+Consumer Discretionary
+Equity
+3.41%
+Bank Of Baroda
+Financial
+Equity
+3.25%
+eClerx Services Ltd
+Technology
+Equity
+2.42%
+PVR Ltd
+Consumer Discretionary
+Equity
+2.32%
+Indian Bank
+Financial
+Equity
+2.28%
+Pearl Global Industries Ltd
+Consumer Discretionary
+Equity
+2.28%
+Krishna Institute Of Medical Sciences Ltd
+Healthcare
+Equity
+2.13%
+Eris Lifesciences Ltd
+Healthcare
+Equity
+2.07%
+The Federal Bank Ltd
+Financial
+Equity
+1.92%
+Vijaya Diagnostic Centre Ltd
+Healthcare
+Equity
+1.78%
+Home First Finance Company India Ltd
+Financial
+Equity
+1.74%
+The Great Eastern Shipping Company Ltd
+Energy & Utilities
+Equity
+1.73%
+Chalet Hotels Ltd
+Consumer Discretionary
+Equity
+1.66%
+Apar Industries Ltd
+Industrials
+Equity
+1.54%
+Sudarshan Chemical Industries Ltd
+Materials
+Equity
+1.54%
+Kalpataru Power Transmission Ltd
+Industrials
+Equity
+1.51%
+City Union Bank Ltd
+Financial
+Equity
+1.50%
+Timken India Ltd
+Industrials
+Equity
+1.34%
+Suprajit Engineering Ltd
+Consumer Discretionary
+Equity
+1.33%
+Godrej Consumer Products Ltd
+Consumer Staples
+Equity
+1.33%
+Power Mech Projects Ltd
+Industrials
+Equity
+1.32%
+Dodla Dairy Ltd
+Consumer Staples
+Equity
+1.31%
+Akzo Nobel India Ltd
+Materials
+Equity
+1.26%
+Aditya Vision Ltd
+Consumer Discretionary
+Equity
+1.21%
+Vardhman Textiles Ltd
+Consumer Discretionary
+Equity
+1.21%
+Blue Dart Express Ltd
+Industrials
+Equity
+1.20%
+Fiem Industries Ltd
+Consumer Discretionary
+Equity
+1.16%
+Zensar Technologies Ltd
+Technology
+Equity
+1.13%
+JK Tyre & Industries Ltd
+Consumer Discretionary
+Equity
+1.12%
+Sonata Software Ltd
+Technology
+Equity
+1.12%
+Redington Ltd
+Technology
+Equity
+1.09%
+LG Balakrishnan & Brothers Ltd
+Consumer Discretionary
+Equity
+1.08%
+UTI Asset Management Company Ltd
+Financial
+Equity
+1.05%
+Mahindra CIE Automotive Ltd
+Consumer Discretionary
+Equity
+1.04%
+Vishal Mega Mart Ltd.
+Consumer Discretionary
+Equity
+1.00%
+NRB Bearings Ltd
+Industrials
+Equity
+0.99%
+VRL Logistics Ltd
+Industrials
+Equity
+0.97%
+Voltamp Transformers Ltd
+Industrials
+Equity
+0.96%
+Shoppers Stop Ltd
+Consumer Discretionary
+Equity
+0.95%
+Indigo Paints Ltd
+Materials
+Equity
+0.93%
+Sharda Cropchem Ltd
+Materials
+Equity
+0.91%
+Tega Industries Ltd
+Industrials
+Equity
+0.91%
+Fortis Healthcare Ltd
+Healthcare
+Equity
+0.90%
+Equitas Small Finance Bank Ltd
+Financial
+Equity
+0.87%
+Lumax Industries Ltd
+Consumer Discretionary
+Equity
+0.85%
+Usha Martin Ltd
+Materials
+Equity
+0.85%
+Transport Corporation Of India Ltd
+Industrials
+Equity
+0.80%
+Chambal Fertilisers & Chemicals Ltd
+Materials
+Equity
+0.77%
+DHFL VYSYA HOUSING FINANCE LIMITED EQ
+Financial
+Equity
+0.77%
+Kirloskar Ferrous Industries Ltd
+Materials
+Equity
+0.74%
+SKF India (Industrial) Ltd
+Industrials
+Equity
+0.68%
+GMM Pfaudler Ltd
+Industrials
+Equity
+0.68%
+Tata Steel Ltd
+Materials
+Equity
+0.63%
+The Anup Engineering Ltd
+Industrials
+Equity
+0.63%
+Vedant Fashions Ltd
+Consumer Discretionary
+Equity
+0.59%
+Unichem Laboratories Ltd
+Healthcare
+Equity
+0.58%
+Redtape Ltd
+Consumer Discretionary
+Equity
+0.57%
+Mastek Ltd
+Technology
+Equity
+0.56%
+Wakefit Innovations Ltd.
+Consumer Discretionary
+Equity
+0.54%
+Bajaj Consumer Care Ltd
+Consumer Staples
+Equity
+0.48%
+Gateway Distriparks Ltd
+Industrials
+Equity
+0.44%
+Bajaj Electricals Ltd
+Consumer Discretionary
+Equity
+0.43%
+Awfis Space Solutions Ltd.
+Industrials
+Equity
+0.43%
+Paras Healthcare Ltd.
+Healthcare
+Equity
+0.42%
+GNA Axles Ltd
+Consumer Discretionary
+Equity
+0.41%
+PNC Infratech Ltd
+Industrials
+Equity
+0.39%
+SKF India Ltd
+Industrials
+Equity
+0.39%
+Jupiter Life Line Hospitals Ltd.
+Healthcare
+Equity
+0.37%
+Gujarat Pipavav Port Ltd
+Industrials
+Equity
+0.37%
+Vesuvius India Ltd
+Industrials
+Equity
+0.36%
+KEC International Ltd
+Industrials
+Equity
+0.36%
+Insecticides (India) Ltd
+Materials
+Equity
+0.36%
+Emami Ltd
+Consumer Staples
+Equity
+0.35%
+La Opala RG Ltd
+Consumer Discretionary
+Equity
+0.35%
+Ion Exchange (India) Ltd
+Industrials
+Equity
+0.33%
+IFGL Refractories Ltd
+Industrials
+Equity
+0.28%
+Kei Industries Ltd
+Industrials
+Equity
+0.28%
+G R Infraprojects Ltd
+Industrials
+Equity
+0.27%
+BEML Ltd
+Industrials
+Equity
+0.24%
+Goodyear India Ltd
+Consumer Discretionary
+Equity
+0.21%
+Sula Vineyards Ltd
+Consumer Staples
+Equity
+0.20%
+Triveni Turbine Ltd
+Industrials
+Equity
+0.17%
+DB Corp Ltd
+Industrials
+Equity
+0.17%
+Carborundum Universal Ltd
+Materials
+Equity
+0.16%
+Finolex Cables Ltd
+Industrials
+Equity
+0.12%
+TCI Express Ltd
+Industrials
+Equity
+0.04%
+Net Payables
+Unspecified
+Net Payables
+-0.08%
+See All
+Minimum investments
+Min. for 1st investment
+₹100
+Min. for 2nd investment
+₹100
+Min. for SIP
+₹100
+Understand terms
+Annualised returns
+Average of the yearly returns of a mutual fund over a given period.
+Absolute returns
+The total return of a mutual fund over a given period.
+Returns and rankings
+Annualised returns
+Absolute returns
+Name
+3Y
+5Y
+10Y
+All
+Fund returns
++6.8%
++13.7%
++18.1%
++17.7%
+Category average (Equity Small Cap)
++12.2%
++16.1%
++18.6%
++20.1%
+Rank (Equity Small Cap)
+35
+18
+--
+Understand terms
+Expense ratio
+A fee payable to a mutual fund house for managing your mutual fund investments.     It is the total percentage of a company's fund assets used for administrative, management, advertising, and other expenses.
+Tax
+A percentage of your capital gains payable to the government upon exiting your mutual fund investments.     Taxation is categorized as long-term capital gains (LTCG) and short-term capital gains (STCG) depending on your holding period and the type of fund.
+Exit load
+A fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.
+Stamp duty
+A form of tax payable for the purchase or sale of an asset or security.
+Exit Load
+08 May 2015
+Exit load of 1% if redeemed within 1 year
+18 Dec 2014
+Exit load of 2% if redeemed within 12 months, 1% if redeemed after 12 months but within 24 months and 0.50% if redeemed after 24 months but within 36 months
+01 Jul 2014
+Exit load of 2% if redeemed within 12 months and 1% if redeemed after 12 months but before 18 months
+01 Jan 2013
+Exit load of 1% if redeemed within 1 year
+Exit load, stamp duty and tax
+Exit load
+Exit load of 1% if redeemed within 1 year
+Stamp duty on investment: 0.005% (from July 1st, 2020)
+from July 1st 2020
+Tax implication
+If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.
+Check past data
+Compare similar funds
+Name
+1Y
+3Y
+Fund Size(Cr)
+Select Invesco India Small Cap Fund Direct Growth to compare
+Invesco India Small Cap Fund Direct Growth
++27.01%
++20.93%
+19,297.84
+Select ITI Small Cap Fund Direct Growth to compare
+ITI Small Cap Fund Direct Growth
++25.54%
++19.20%
+3,936.31
+Select Bandhan Small Cap Fund Direct Growth to compare
+Bandhan Small Cap Fund Direct Growth
++9.45%
++17.52%
+38,707.51
+Select Quant Small Cap Fund Direct Plan Growth to compare
+Quant Small Cap Fund Direct Plan Growth
++11.78%
++11.41%
+35,265.52
+Select Nippon India Small Cap Fund Direct Growth to compare
+Nippon India Small Cap Fund Direct Growth
++9.93%
++10.82%
+82,507.19
+Compare
+Fund management
+CS
+Chirag Setalvad
+Jun 2014
+- Present
+View details
+Education
+Mr. Setalvad is a B. Sc and MBA from University of North Carolina.
+Experience
+Prior to joining HDFC AMC he has worked with New Vernon Advisory Services Ltd., HDFC AMC and ING Barings N.V.
+Also manages these schemes
+HDFC Mid Cap Fund Direct Growth
+H SIF Equity Ex Top 100 Long Short Fund Direct Growth
+HDFC Small Cap Fund Direct Growth
+HDFC Retirement Fund Equity Plan Direct Growth
+HDFC Retirement Fund Hybrid Equity Plan Direct Growth
+HDFC Retirement Fund Hybrid Debt Plan Direct Growth
+HDFC Children's Fund Direct Plan
+GA
+Gopal Agrawal
+Aug 2026
+- Present
+View details
+Education
+Mr.Agrawal is a  B.E and MBM.
+Experience
+Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.
+Also manages these schemes
+HDFC Flexi Cap Direct Plan Growth
+HDFC Value Fund Direct Plan Growth
+HDFC Ultra Short to Short Term Fund Direct Growth
+HDFC Focused Fund Direct Growth
+HDFC Floating Interest Rates Fund Direct Plan Growth
+HDFC Balanced Advantage Fund Direct Growth
+HDFC Dynamic Term Fund Direct Plan Growth
+HDFC Medium Term Fund Direct Growth
+HDFC Medium to Long Term Fund Direct Growth
+HDFC Infrastructure Fund Direct Growth
+HDFC Corporate Bond Fund Direct Plan Growth
+HDFC Conservative Hybrid Fund Direct Growth
+HDFC Mid Cap Fund Direct Growth
+HDFC Equity Savings Direct Plan Growth
+HDFC Multi Asset Allocation Fund Direct Growth
+HDFC Aggressive Hybrid Fund Direct Plan Growth
+HDFC Short Term Fund Direct Plan Growth
+HDFC ELSS Tax Saver Fund Direct Plan Growth
+HDFC Large Cap Fund Direct Growth
+H SIF Hybrid Long Short Fund Direct Growth
+H SIF Equity Ex Top 100 Long Short Fund Direct Growth
+HDFC Credit Risk Fund Direct Growth
+HDFC Banking and PSU Debt Fund Direct Growth
+HDFC Arbitrage Fund Direct Growth
+HDFC Large & Mid Cap Fund Direct Growth
+HDFC Small Cap Fund Direct Growth
+HDFC Ultra Short Term Fund Direct Growth
+HDFC Liquid Direct Plan Growth
+HDFC Money Market Fund Direct Growth
+HDFC Retirement Fund Equity Plan Direct Growth
+HDFC Retirement Fund Hybrid Equity Plan Direct Growth
+HDFC Retirement Fund Hybrid Debt Plan Direct Growth
+HDFC Dividend Yield Fund Direct Growth
+HDFC Housing Opportunities Fund Direct Growth
+HDFC Banking & Financial Services Fund Direct Growth
+HDFC Multi Cap Fund Direct Growth
+HDFC Business Cycle Fund Direct Growth
+HDFC Long Term Fund Direct Growth
+HDFC MNC Fund Direct Growth
+HDFC Defence Fund Direct Growth
+HDFC Consumption Fund Direct Growth
+HDFC Transportation and Logistics Fund Direct Growth
+HDFC Technology Fund Direct Growth
+HDFC Pharma And Healthcare Fund Direct Growth
+HDFC Manufacturing Fund Direct Growth
+HDFC Children's Fund Direct Plan
+HDFC Innovation Fund Direct Growth
+HB
+Harish Bihani
+Nov 2026
+- Present
+View details
+Education
+Mr. Bihani has done MBA in Finance
+Experience
+Prior to joining HDFC Mutual Fund, he has worked with Kotak Mutual Fund, ICICI Prudential Mutual Fund, SBI Mutual Fund, Kotak Instituitional Equities, CIMB Securities, RBS Equities India Pvt. Ltd., Indiabulls Securities Ltd. and Reliance Equities International Pvt. Ltd.
+Also manages these schemes
+HDFC Small Cap Fund Direct Growth
+BK
+Bhagyesh Kagalkar
+Aug 2026
+- Present
+View details
+Education
+Mr. Kagalkar is a B.E. (Production) and MMS (Finance)
+Experience
+Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust.
+Also manages these schemes
+HDFC Flexi Cap Direct Plan Growth
+HDFC Focused Fund Direct Growth
+HDFC Infrastructure Fund Direct Growth
+HDFC Conservative Hybrid Fund Direct Growth
+HDFC Mid Cap Fund Direct Growth
+HDFC Equity Savings Direct Plan Growth
+HDFC Multi Asset Allocation Fund Direct Growth
+HDFC Aggressive Hybrid Fund Direct Plan Growth
+HDFC Large Cap Fund Direct Growth
+HDFC Large & Mid Cap Fund Direct Growth
+HDFC Small Cap Fund Direct Growth
+HDFC Dividend Yield Fund Direct Growth
+HDFC Housing Opportunities Fund Direct Growth
+HDFC Multi Asset Active FoF Direct Growth
+HDFC Banking & Financial Services Fund Direct Growth
+HDFC Multi Cap Fund Direct Growth
+HDFC Business Cycle Fund Direct Growth
+HDFC MNC Fund Direct Growth
+HDFC Defence Fund Direct Growth
+HDFC Consumption Fund Direct Growth
+HDFC Transportation and Logistics Fund Direct Growth
+HDFC Technology Fund Direct Growth
+HDFC Pharma And Healthcare Fund Direct Growth
+HDFC Manufacturing Fund Direct Growth
+HDFC Innovation Fund Direct Growth
+HDFC Gold Silver Passive FoF Direct Growth
+About HDFC Small Cap Fund Direct Growth
+HDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹
+HDFC Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund. This scheme was made available to investors on 09 Dec 1999. Chirag Setalvad is the Current Fund Manager of HDFC Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹10,01,290 Cr and the Latest NAV as of 23 Dec 2026 is ₹155.87.
+The HDFC Small Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year
+...Read more
+Investment Objective
+The scheme seeks to provide long-term capital appreciation /income by investing predominantly in Small-Cap companies.
+Fund benchmark
+BSE 250 SmallCap Total Return Index
+Scheme Information Document(SID)
+Fund house
+HDFC Mutual Fund
+Rank (total assets)
+#2 in India
+Total AUM
+₹10,01,290.28 Cr
+Date of Incorporation
+09 Dec 1999
+Phone
+022 – 66316333
+E-mail
+shareholders.relations@hdfcfund.com
+Website
+http://www.hdfcfund.com
+Launch Date
+09 Dec 1999
+Address
+"HDFC House", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020
+Custodian
+Citibank NA
+Registrar & Transfer Agent
+Cams
+Email
+enq_h@camsonline.com
+Website
+www.camsonline.com
+Address
+7th Floor, Tower II, Rayala Towers, 158, Anna Salai,
+Other plans in the same fund
+Name
+HDFC Small Cap Fund Direct IDCW
+FAQs
+How to Invest in HDFC Small Cap Fund Direct Growth?
+You can easily invest in HDFC Small Cap Fund Direct Growth in a hassle-free manner on Groww. The
+process is extremely simple, quick and completely paperless. Invest in a few minutes with the following steps:
+Log on to your Groww account
+Search for HDFC Small Cap Fund Direct Growth from the search box
+In order to invest, you will have to complete all the KYC formalities which are completely online and paperless
+and take a few minutes to complete
+Once you are done with that, you can start investing in HDFC Small Cap Fund Direct Growth as SIP or lumpsum as per your
+investment objective and risk tolerance
+What kind of returns does HDFC Small Cap Fund Direct Growth provide?
+The HDFC Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 17.73% since its inception.
+How much expense ratio is charged by HDFC Small Cap Fund Direct Growth?
+The term
+Expense Ratio
+used for HDFC Small Cap Fund Direct Growth or any other mutual fund is the annual
+charges one needs to pay to the Mutual Fund company for managing your investments in that fund.
+The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.78% as of 24 Dec 2026...
+What is the AUM of HDFC Small Cap Fund Direct Growth?
+The AUM, short for
+Assets Under Management
+of HDFC Small Cap Fund Direct Growth is ₹40,825.89Cr as of 24 Dec 2026.
+How to Redeem HDFC Small Cap Fund Direct Growth?
+If you want to sell your HDFC Small Cap Fund Direct Growth holdings, go to your holding on the app or
+web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
+desired amount or if you wish to redeem the entire holding amount then select the 'redeem all' checkbox.
+Can I invest in SIP and Lump Sum of HDFC Small Cap Fund Direct Growth?
+You can select either
+SIP
+or
+Lumpsum
+investment of HDFC Small Cap Fund Direct Growth based on
+your investment objective and risk tolerance.
+What is the NAV of HDFC Small Cap Fund Direct Growth?
+The NAV of HDFC Small Cap Fund Direct Growth is ₹155.87 as of 23 Dec 2026.
+What is the PE and PB ratio of HDFC Small Cap Fund Direct Growth?
+The
+PE ratio
+ratio of HDFC Small Cap Fund Direct Growth is determined by dividing the market price by
+its earnings per share and the
+PB ratio
+of the same is evaluated by dividing the stock price per share by its book value
+per share (BVPS).
+Looking to invest in mutual funds?
+Explore diversified funds designed for every investor
+Invest Now
+Home
+Mutual Funds
+HDFC Mutual Fund
+HDFC Small Cap Fund Direct Growth
+Vaishnavi Tech Park, South Tower, 3rd Floor
+Sarjapur Main Road, Bellandur, Bengaluru – 560103
+Karnataka
+Contact Us
+Download the App
+GROWW
+About Us
+Pricing
+Blog
+Media & Press
+Careers
+Help & Support
+Trust & Safety
+Investor Relations
+PRODUCTS
+Stocks
+F&O
+MTF
+ETF
+IPO
+Mutual Funds
+Commodities
+Groww Terminal
+915 Terminal
+Stock Screens
+Algo Trading
+Groww Charts
+Groww Digest
+Demat Account
+Groww AMC
+PMS
+Bonds
+Credit
+US Stocks
+© 2016-2026 Groww. All rights reserved.
+Version: 8.3.4
+Share Market
+Indices
+F&O
+US Stocks
+Mutual Funds
+ETFs
+Funds By Groww
+Calculators
+IPO
+Miscellaneous
+Top Gainers Stocks
+52 Weeks Low Stocks
+Oversold Stocks
+Top Losers Stocks
+Stocks Market Calender
+Stocks Sectors
+Most Traded Stocks
+Stocks Screener
+Intraday
+Stocks Feed
+Breakout Stocks
+52 Weeks High Stocks
+Overbought Stocks
+NIFTY 50
+NIFTY Midcap 100
+NIFTY 100
+US Tech 100
+NIFTY Realty
+Nikkei index
+SENSEX
+NIFTY Smallcap 100
+NIFTY Auto
+Dow Jones Futures
+NIFTY PSU Bank
+NIFTY FMCG
+NIFTY BANK
+NIFTY MIDCAP 150
+KOSPI Index
+Dow Jones Index
+Gift Nifty
+BSE BANKEX
+India VIX
+NIFTY Pharma
+HANG SENG Index
+BSE 100
+FTSE 100 Index
+S&P 500
+NIFTY NEXT 50
+NIFTY Metal
+DAX Index
+NIFTY Fin Service
+CAC Index
+Nifty Pvt Bank
+NIFTY Bank Options
+Finnifty Options
+Crude Oil Mini Future Price
+Gold Petal Future Price
+Silver Micro Future Price
+Nickel Future Price
+Natural Gas Mini MCX Option Chain
+Copper MCX Option Chain
+F&O Top Gainers
+NIFTY 50 Futures
+Gold Future Price
+Natural Gas Future Price
+Zinc Future Price
+Gold MCX Option Chain
+Gold Mini MCX Option Chain
+Commodities Expiry Calendar
+F&O Top Losers
+NIFTY Bank Futures
+Gold Mini Future Price
+Natural Gas Mini Future Price
+Copper Future Price
+Crude Oil MCX Option Chain
+Silver MCX Option Chain
+NIFTY 50 Options
+Finnifty Futures
+Gold Ten Future Price
+Silver Future Price
+Aluminium Future Price
+Crude Oil Mini MCX Option Chain
+Silver Mini MCX Option Chain
+Bse Sensex Options
+Crude Oil Future Price
+Gold Guinea Future Price
+Silver Mini Future Price
+Electricity Future Price
+Natural Gas MCX Option Chain
+Zinc MCX Option Chain
+NVIDIA
+Tesla
+Take-Two Interactive Software
+Meta Platforms
+Apple
+Amazon
+Advanced Micro Devices
+Taiwan Semiconductor Manufacturing
+Anthropic
+Gold.com
+Berkshire Hathaway Class B
+JPMorgan Chase & Co
+SpaceX
+Micron Technology
+Invesco QQQ
+Bloom Energy
+Microsoft
+Google
+Sandisk
+Nike
+NFO
+Mutual Funds Categories
+Best MidCap Mutual funds
+Best Sectoral Mutual funds
+Best Aggressive Hybrid Mutual funds
+HDFC Flexi Cap Fund
+Kotak Small Cap Fund
+SBI
+Quant
+Mirae Asset
+DSP
+Baroda BNP Paribas
+Mahindra Manulife
+Sundaram
+Samco
+Taurus
+MF Screener
+Debt Mutual Funds
+Best Multicap Mutual funds
+Best Contra Mutual funds
+Best Conservative Hybrid Mutual funds
+Motilal Oswal Nifty India Defence Index Fund
+Mirae Asset ELSS Tax Saver Fund
+HDFC
+PPFAS
+UTI
+Kotak Mahindra
+Zerodha
+Invesco
+Navi
+PGIM
+Compare Mutual Funds
+Best Debt Mutual funds
+Best Large Cap Mutual funds
+Best Value Oriented Mutual funds
+Parag Parikh Flexi Cap Fund
+Tata Small Cap Fund
+Canara Robeco Bluechip Equity Fund
+ICICI Prudential
+LIC
+Canara Robeco
+Whiteoak
+Franklin Templeton
+NJ
+JM
+360 One
+MF Knowledge Centre
+Best Equity Mutual funds
+Best Small Cap Mutual funds
+Best Arbitrage Mutual funds
+Nippon India Small Cap Fund
+ICICI Prudential India Opportunities Fund
+Quant Infrastructure Fund
+Nippon India
+TATA
+Bandhan
+Edelweiss
+HSBC
+Union
+Quantum
+Shriram
+Mutual Fund Houses
+Best Hybrid Mutual funds
+Best ELSS Mutual funds
+Best Dividend Yield Mutual funds
+HDFC Mid Cap Opportunities Fund
+Tata Ethical Fund
+GrowwMF
+Motilal Oswal
+Aditya Birla
+Axis
+Bank of India
+Bajaj Finserv
+Helios
+ITI
+Trust
+International
+Silver
+Midcap
+Liquid
+Debt
+Index
+Bank Nifty
+Nifty IT
+Equity
+Nifty 50
+Nifty Metal
+Nifty Auto
+Commodity
+Nifty Next 50
+Healthcare
+Groww
+Gold
+Sensex
+Defence
+Groww Large Cap Fund
+Groww Short Term Fund
+Groww Nifty 200 ETF FOF
+Groww Nifty Non Cyclical Consumer Index Fund
+Groww Nifty PSU Bank Fund
+Groww Gilt Fund
+Groww Multi Asset Allocation Fund
+Groww Value Fund
+Groww Liquid Fund
+Groww Nifty 500 Momentum 50 ETF FOF
+Groww Multicap Fund
+Groww Nifty Smallcap 250 Momentum Quality 100 Index Fund
+Groww Silver ETF FOF
+Groww Nifty Capital Markets ETF FoF
+Groww Nifty Total Market Index Fund
+Groww Overnight Fund
+Groww Nifty Private Bank Index Fund
+Groww Nifty Next 50 Index Fund
+Groww Nifty Smallcap 250 Index Fund
+Groww BSE Power ETF FOF
+Groww Multi Asset Omni FoF
+Groww Aggressive Hybrid Fund
+Groww Dynamic Term Fund
+Groww Arbitrage Fund
+Groww Money Market Fund
+Groww Nifty India Defence ETF FOF
+Groww Nifty India Internet ETF FoF
+Groww Nifty Midcap 150 Index Fund
+Groww ELSS Tax Saver Fund
+Groww Nifty EV New Age Automotive ETF FOF
+Groww Banking & Financial Services Fund
+Groww Small Cap Fund
+Groww Nifty India Railways PSU Index Fund
+Groww Nifty 50 Index Fund
+Groww BSE Hospitals ETF FoF
+SIP Calculator
+Brokerage Calculator
+RD Calculator
+HRA Calculator
+Home Loan EMI Calculator
+Lumpsum Calculator
+Margin Calculator
+FD Calculator
+Salary Calculator
+ROI Calculator
+SWP Calculator
+Stock Average Calculator
+EPF Calculator
+TDS Calculator
+MTF Calculator
+MF Calculator
+SSY Calculator
+Income Tax Calculator
+EMI Calculator
+Step-Up SIP Calculator
+PPF Calculator
+GST Calculator
+Car Loan EMI Calculator
+What is IPO?
+How to Apply for an IPO
+Open IPOs
+What is Grey Market Premium?
+Upcoming IPOs
+Mainboard IPOs
+Closed IPOs
+SME IPOs
+IPO Subscription Status
+IPO Allotment Status
+Corporate Bonds
+Blog
+Investor Relations
+Invest in Gold
+HUF Demat Account
+Media & Press
+Gold Rates
+Invest in Silver
+Bonds IPO
+Careers
+Silver Rates
+Sitemap
+About Us
+Help & Support
+Glossary
+NRI Demat Account
+Pricing
+Trust & Safety
+Groww Digest
+Minor Demat Account
+Others:
+NSE
+BSE
+MCX
+Terms and Conditions
+Policies and Procedures
+Regulatory & Other Info
 Privacy Policy
-Tariff Rates
-Log in to your account
+Disclosure
+SMART ODR
+Download Forms
+Information Security Practices
+Investor Charter and Grievance
+Bug Bounty
+Groww Pay - Terms of use
+Groww Pay - Privacy policy
+Groww IFSC
+Mutual Funds:
+Others
+Stocks:
+Others
