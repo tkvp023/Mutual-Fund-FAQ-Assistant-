@@ -34,9 +34,9 @@ Returns for HDFC Large Cap Fund Direct Growth:
   10Y: | Annualised +13.63% | SIP XIRR +12.78%
   Since Inception: | Annualised +13.05% | SIP XIRR +13.00%
 Vs Category:
-  Category avg 1Y: +3.66%
-  Category avg 3Y: +9.40%
-  Category avg 5Y: +11.46%
+  Category avg 1Y: +0.42%
+  Category avg 3Y: +8.89%
+  Category avg 5Y: +11.02%
 Category Ranking:
   Rank 1Y: #59 in Large Cap
   Rank 3Y: #55 in Large Cap
@@ -66,9 +66,9 @@ Lock-in: None
 
 --- Chunk 6 | HDFC Large Cap Fund Direct Growth | section: performance_ranking | type: performance_ranking ---
 Performance & Rankings for HDFC Large Cap Fund Direct Growth
-  1Y: Fund -0.35% | Category avg +3.66%
-  3Y: Fund +7.29% | Category avg +9.40%
-  5Y: Fund +12.43% | Category avg +11.46%
+  1Y: Fund -0.35% | Category avg +0.42%
+  3Y: Fund +7.29% | Category avg +8.89%
+  5Y: Fund +12.43% | Category avg +11.02%
   Rank 1Y: #59 in Large Cap
   Rank 3Y: #55 in Large Cap
   Rank 5Y: #9 in Large Cap
@@ -218,11 +218,11 @@ A: The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the
 
 --- Chunk 26 | HDFC Large Cap Fund Direct Growth | section: faq | type: faq ---
 Q: How much expense ratio is charged by HDFC Large Cap Fund Direct Growth?
-A: The term Expense Ratio used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 25 Dec 2026...
+A: The term Expense Ratio used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 1.00% as of 26 Dec 2026...
 
 --- Chunk 27 | HDFC Large Cap Fund Direct Growth | section: faq | type: faq ---
 Q: What is the AUM of HDFC Large Cap Fund Direct Growth?
-A: The AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 25 Dec 2026.
+A: The AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 26 Dec 2026.
 
 --- Chunk 28 | HDFC Large Cap Fund Direct Growth | section: faq | type: faq ---
 Q: How to Redeem HDFC Large Cap Fund Direct Growth?
@@ -272,9 +272,9 @@ Returns for HDFC Small Cap Fund Direct Growth:
   10Y: | Annualised +18.07% | SIP XIRR +16.78%
   Since Inception: | Annualised +17.68% | SIP XIRR +17.46%
 Vs Category:
-  Category avg 1Y: +16.59%
-  Category avg 3Y: +12.15%
-  Category avg 5Y: +16.05%
+  Category avg 1Y: +12.51%
+  Category avg 3Y: +11.77%
+  Category avg 5Y: +15.77%
 Category Ranking:
   Rank 1Y: #49 in Small Cap
   Rank 3Y: #35 in Small Cap
@@ -305,9 +305,9 @@ Lock-in: None
 
 --- Chunk 37 | HDFC Small Cap Fund Direct Growth | section: performance_ranking | type: performance_ranking ---
 Performance & Rankings for HDFC Small Cap Fund Direct Growth
-  1Y: Fund -2.25% | Category avg +16.59%
-  3Y: Fund +6.61% | Category avg +12.15%
-  5Y: Fund +13.67% | Category avg +16.05%
+  1Y: Fund -2.25% | Category avg +12.51%
+  3Y: Fund +6.61% | Category avg +11.77%
+  5Y: Fund +13.67% | Category avg +15.77%
   Rank 1Y: #49 in Small Cap
   Rank 3Y: #35 in Small Cap
   Rank 5Y: #19 in Small Cap
@@ -507,11 +507,11 @@ A: The HDFC Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the
 
 --- Chunk 59 | HDFC Small Cap Fund Direct Growth | section: faq | type: faq ---
 Q: How much expense ratio is charged by HDFC Small Cap Fund Direct Growth?
-A: The term Expense Ratio used for HDFC Small Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.78% as of 25 Dec 2026...
+A: The term Expense Ratio used for HDFC Small Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.78% as of 26 Dec 2026...
 
 --- Chunk 60 | HDFC Small Cap Fund Direct Growth | section: faq | type: faq ---
 Q: What is the AUM of HDFC Small Cap Fund Direct Growth?
-A: The AUM, short for Assets Under Management of HDFC Small Cap Fund Direct Growth is ₹40,825.89Cr as of 25 Dec 2026.
+A: The AUM, short for Assets Under Management of HDFC Small Cap Fund Direct Growth is ₹40,825.89Cr as of 26 Dec 2026.
 
 --- Chunk 61 | HDFC Small Cap Fund Direct Growth | section: faq | type: faq ---
 Q: How to Redeem HDFC Small Cap Fund Direct Growth?
@@ -562,9 +562,9 @@ Returns for HDFC Mid Cap Fund Direct Growth:
   10Y: | Annualised +18.32% | SIP XIRR +18.95%
   Since Inception: | Annualised +19.64% | SIP XIRR +19.07%
 Vs Category:
-  Category avg 1Y: +8.18%
-  Category avg 3Y: +12.56%
-  Category avg 5Y: +15.93%
+  Category avg 1Y: +4.12%
+  Category avg 3Y: +12.03%
+  Category avg 5Y: +15.50%
 Category Ranking:
   Rank 1Y: #22 in Mid Cap
   Rank 3Y: #13 in Mid Cap
@@ -592,9 +592,9 @@ Lock-in: None
 
 --- Chunk 70 | HDFC Mid Cap Fund Direct Growth | section: performance_ranking | type: performance_ranking ---
 Performance & Rankings for HDFC Mid Cap Fund Direct Growth
-  1Y: Fund +3.27% | Category avg +8.18%
-  3Y: Fund +13.38% | Category avg +12.56%
-  5Y: Fund +19.29% | Category avg +15.93%
+  1Y: Fund +3.27% | Category avg +4.12%
+  3Y: Fund +13.38% | Category avg +12.03%
+  5Y: Fund +19.29% | Category avg +15.50%
   Rank 1Y: #22 in Mid Cap
   Rank 3Y: #13 in Mid Cap
   Rank 5Y: #4 in Mid Cap
@@ -772,11 +772,11 @@ A: The HDFC Mid Cap Fund Direct Growth has been there from 01 Jan 2013 and the a
 
 --- Chunk 90 | HDFC Mid Cap Fund Direct Growth | section: faq | type: faq ---
 Q: How much expense ratio is charged by HDFC Mid Cap Fund Direct Growth?
-A: The term Expense Ratio used for HDFC Mid Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.73% as of 25 Dec 2026...
+A: The term Expense Ratio used for HDFC Mid Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.73% as of 26 Dec 2026...
 
 --- Chunk 91 | HDFC Mid Cap Fund Direct Growth | section: faq | type: faq ---
 Q: What is the AUM of HDFC Mid Cap Fund Direct Growth?
-A: The AUM, short for Assets Under Management of HDFC Mid Cap Fund Direct Growth is ₹1,09,847.79Cr as of 25 Dec 2026.
+A: The AUM, short for Assets Under Management of HDFC Mid Cap Fund Direct Growth is ₹1,09,847.79Cr as of 26 Dec 2026.
 
 --- Chunk 92 | HDFC Mid Cap Fund Direct Growth | section: faq | type: faq ---
 Q: How to Redeem HDFC Mid Cap Fund Direct Growth?
@@ -824,10 +824,10 @@ Returns for HDFC Silver ETF FoF Direct Growth:
   3Y: | Annualised +23.78% | SIP XIRR +15.08%
   Since Inception: | Annualised +24.13% | SIP XIRR +18.83%
 Vs Category:
-  Category avg 1Y: -24.70%
-  Category avg 3Y: +25.55%
+  Category avg 1Y: -30.12%
+  Category avg 3Y: +25.24%
 Category Ranking:
-  Rank 1Y: #8 in Silver
+  Rank 1Y: #9 in Silver
   Rank 3Y: #4 in Silver
 
 --- Chunk 99 | HDFC Silver ETF FoF Direct Growth | section: exit_load_tax | type: exit_load_tax ---
@@ -855,9 +855,9 @@ Lock-in: None
 
 --- Chunk 101 | HDFC Silver ETF FoF Direct Growth | section: performance_ranking | type: performance_ranking ---
 Performance & Rankings for HDFC Silver ETF FoF Direct Growth
-  1Y: Fund -32.94% | Category avg -24.70%
-  3Y: Fund +23.78% | Category avg +25.55%
-  Rank 1Y: #8 in Silver
+  1Y: Fund -32.94% | Category avg -30.12%
+  3Y: Fund +23.78% | Category avg +25.24%
+  Rank 1Y: #9 in Silver
   Rank 3Y: #4 in Silver
 Sharpe Ratio: 0.5800
 Alpha: -0.2600
@@ -897,11 +897,11 @@ A: The HDFC Silver ETF FoF Direct Growth has been there from 28 Oct 2022 and the
 
 --- Chunk 108 | HDFC Silver ETF FoF Direct Growth | section: faq | type: faq ---
 Q: How much expense ratio is charged by HDFC Silver ETF FoF Direct Growth?
-A: The term Expense Ratio used for HDFC Silver ETF FoF Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Silver ETF FoF Direct Growth is 0.22% as of 25 Dec 2026...
+A: The term Expense Ratio used for HDFC Silver ETF FoF Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Silver ETF FoF Direct Growth is 0.22% as of 26 Dec 2026...
 
 --- Chunk 109 | HDFC Silver ETF FoF Direct Growth | section: faq | type: faq ---
 Q: What is the AUM of HDFC Silver ETF FoF Direct Growth?
-A: The AUM, short for Assets Under Management of HDFC Silver ETF FoF Direct Growth is ₹3,222.10Cr as of 25 Dec 2026.
+A: The AUM, short for Assets Under Management of HDFC Silver ETF FoF Direct Growth is ₹3,222.10Cr as of 26 Dec 2026.
 
 --- Chunk 110 | HDFC Silver ETF FoF Direct Growth | section: faq | type: faq ---
 Q: How to Redeem HDFC Silver ETF FoF Direct Growth?
@@ -951,11 +951,11 @@ Returns for HDFC Gold ETF Fund of Fund Direct Plan Growth:
   10Y: | Annualised +15.20% | SIP XIRR +17.07%
   Since Inception: | Annualised +9.38% | SIP XIRR +14.06%
 Vs Category:
-  Category avg 1Y: -5.48%
-  Category avg 3Y: +26.58%
-  Category avg 5Y: +20.40%
+  Category avg 1Y: -8.20%
+  Category avg 3Y: +26.21%
+  Category avg 5Y: +20.79%
 Category Ranking:
-  Rank 1Y: #14 in Gold
+  Rank 1Y: #15 in Gold
   Rank 3Y: #7 in Gold
   Rank 5Y: #7 in Gold
   Rank 10Y: #4 in Gold
@@ -984,10 +984,10 @@ Lock-in: None
 
 --- Chunk 119 | HDFC Gold ETF Fund of Fund Direct Plan Growth | section: performance_ranking | type: performance_ranking ---
 Performance & Rankings for HDFC Gold ETF Fund of Fund Direct Plan Growth
-  1Y: Fund -9.30% | Category avg -5.48%
-  3Y: Fund +24.51% | Category avg +26.58%
-  5Y: Fund +19.70% | Category avg +20.40%
-  Rank 1Y: #14 in Gold
+  1Y: Fund -9.30% | Category avg -8.20%
+  3Y: Fund +24.51% | Category avg +26.21%
+  5Y: Fund +19.70% | Category avg +20.79%
+  Rank 1Y: #15 in Gold
   Rank 3Y: #7 in Gold
   Rank 5Y: #7 in Gold
   Rank 10Y: #4 in Gold
@@ -1029,11 +1029,11 @@ A: The HDFC Gold ETF Fund of Fund Direct Plan Growth has been there from 01 Jan 
 
 --- Chunk 126 | HDFC Gold ETF Fund of Fund Direct Plan Growth | section: faq | type: faq ---
 Q: How much expense ratio is charged by HDFC Gold ETF Fund of Fund Direct Plan Growth?
-A: The term Expense Ratio used for HDFC Gold ETF Fund of Fund Direct Plan Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth is 0.20% as of 25 Dec 2026...
+A: The term Expense Ratio used for HDFC Gold ETF Fund of Fund Direct Plan Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth is 0.20% as of 26 Dec 2026...
 
 --- Chunk 127 | HDFC Gold ETF Fund of Fund Direct Plan Growth | section: faq | type: faq ---
 Q: What is the AUM of HDFC Gold ETF Fund of Fund Direct Plan Growth?
-A: The AUM, short for Assets Under Management of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹10,098.54Cr as of 25 Dec 2026.
+A: The AUM, short for Assets Under Management of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹10,098.54Cr as of 26 Dec 2026.
 
 --- Chunk 128 | HDFC Gold ETF Fund of Fund Direct Plan Growth | section: faq | type: faq ---
 Q: How to Redeem HDFC Gold ETF Fund of Fund Direct Plan Growth?
