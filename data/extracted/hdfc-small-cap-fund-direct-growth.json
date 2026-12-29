@@ -2,11 +2,11 @@
   "fund_name": "HDFC Small Cap Fund Direct Growth",
   "fund_slug": "hdfc-small-cap-fund-direct-growth",
   "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-  "scraped_at": "2026-12-28T13:58:59.491740",
+  "scraped_at": "2026-12-29T13:22:32.321645",
   "isin": "INF179KA1RW5",
   "scheme_code": "130503",
-  "nav": 155.076,
-  "nav_date": "24-Dec-2026",
+  "nav": 154.938,
+  "nav_date": "28-Dec-2026",
   "aum_cr": 40825.89,
   "expense_ratio": "0.78",
   "category": "Equity",
@@ -22,11 +22,11 @@
   "lock_in": "None",
   "description": "The scheme seeks to provide long-term capital appreciation /income by investing predominantly in Small-Cap companies.",
   "returns_annualised": {
-    "1d": -0.51,
-    "1w": -0.57,
-    "1m": -0.15,
-    "3m": -3.03,
-    "6m": -2.39,
+    "1d": -0.09,
+    "1w": -0.32,
+    "1m": -0.33,
+    "3m": -1.47,
+    "6m": -1.98,
     "1y": -2.25,
     "3y": 6.61,
     "5y": 13.67,
@@ -899,32 +899,32 @@
   "peers": [
     {
       "name": "Invesco India Small Cap Fund Direct Growth",
-      "return_1y": 26.92,
-      "return_3y": 20.76,
+      "return_1y": 27.38,
+      "return_3y": 20.62,
       "aum_cr": 19297.84
     },
     {
       "name": "ITI Small Cap Fund Direct Growth",
-      "return_1y": 24.82,
-      "return_3y": 18.87,
+      "return_1y": 24.54,
+      "return_3y": 18.51,
       "aum_cr": 3936.31
     },
     {
       "name": "Bandhan Small Cap Fund Direct Growth",
-      "return_1y": 9.45,
-      "return_3y": 17.36,
+      "return_1y": 9.48,
+      "return_3y": 17,
       "aum_cr": 38707.51
     },
     {
       "name": "Quant Small Cap Fund Direct Plan Growth",
-      "return_1y": 11.98,
-      "return_3y": 11.31,
+      "return_1y": 11.76,
+      "return_3y": 10.59,
       "aum_cr": 35265.52
     },
     {
       "name": "Nippon India Small Cap Fund Direct Growth",
-      "return_1y": 9.65,
-      "return_3y": 10.61,
+      "return_1y": 9.69,
+      "return_3y": 10.33,
       "aum_cr": 82507.19
     }
   ],
@@ -950,11 +950,11 @@
     },
     {
       "question": "How much expense ratio is charged by HDFC Small Cap Fund Direct Growth?",
-      "answer": "The term Expense Ratio used for HDFC Small Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.78% as of 28 Dec 2026..."
+      "answer": "The term Expense Ratio used for HDFC Small Cap Fund Direct Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.78% as of 29 Dec 2026..."
     },
     {
       "question": "What is the AUM of HDFC Small Cap Fund Direct Growth?",
-      "answer": "The AUM, short for Assets Under Management of HDFC Small Cap Fund Direct Growth is ₹40,825.89Cr as of 28 Dec 2026."
+      "answer": "The AUM, short for Assets Under Management of HDFC Small Cap Fund Direct Growth is ₹40,825.89Cr as of 29 Dec 2026."
     },
     {
       "question": "How to Redeem HDFC Small Cap Fund Direct Growth?",
@@ -966,7 +966,7 @@
     },
     {
       "question": "What is the NAV of HDFC Small Cap Fund Direct Growth?",
-      "answer": "The NAV of HDFC Small Cap Fund Direct Growth is ₹155.08 as of 24 Dec 2026."
+      "answer": "The NAV of HDFC Small Cap Fund Direct Growth is ₹154.94 as of 28 Dec 2026."
     },
     {
       "question": "What is the PE and PB ratio of HDFC Small Cap Fund Direct Growth?",

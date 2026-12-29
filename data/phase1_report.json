@@ -1,8 +1,8 @@
 {
   "phase": "Phase 1: Web Scraping & Content Extraction",
-  "start_time": "2026-12-28T13:58:07.318238",
-  "end_time": "2026-12-28T13:58:59.130143",
-  "duration_seconds": 51.8,
+  "start_time": "2026-12-29T13:21:37.900668",
+  "end_time": "2026-12-29T13:22:31.843089",
+  "duration_seconds": 53.9,
   "scraping": {
     "total_urls": 5,
     "successful": 5,
@@ -16,7 +16,7 @@
         "fund_name": "HDFC Gold ETF Fund of Fund Direct Plan Growth",
         "source_url": "https://groww.in/mutual-funds/hdfc-gold-etf-fund-of-fund-direct-plan-growth",
         "raw_text_length": 19753,
-        "nav_data": 38.7759,
+        "nav_data": 38.5015,
         "returns_found": 10,
         "holdings_found": 3,
         "faqs_found": 8
@@ -24,8 +24,8 @@
       {
         "fund_name": "HDFC Large Cap Fund Direct Growth",
         "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-        "raw_text_length": 23208,
-        "nav_data": 1272.418,
+        "raw_text_length": 23206,
+        "nav_data": 1278.411,
         "returns_found": 10,
         "holdings_found": 50,
         "faqs_found": 8
@@ -34,7 +34,7 @@
         "fund_name": "HDFC Small Cap Fund Direct Growth",
         "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
         "raw_text_length": 25872,
-        "nav_data": 155.076,
+        "nav_data": 154.938,
         "returns_found": 10,
         "holdings_found": 90,
         "faqs_found": 8
@@ -43,7 +43,7 @@
         "fund_name": "HDFC Silver ETF FoF Direct Growth",
         "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth",
         "raw_text_length": 19909,
-        "nav_data": 24.3847,
+        "nav_data": 24.046,
         "returns_found": 8,
         "holdings_found": 3,
         "faqs_found": 8
@@ -52,7 +52,7 @@
         "fund_name": "HDFC Mid Cap Fund Direct Growth",
         "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
         "raw_text_length": 24497,
-        "nav_data": 230.813,
+        "nav_data": 231.528,
         "returns_found": 10,
         "holdings_found": 78,
         "faqs_found": 8
