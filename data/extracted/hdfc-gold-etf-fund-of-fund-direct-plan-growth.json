@@ -2,11 +2,11 @@
   "fund_name": "HDFC Gold ETF Fund of Fund Direct Plan Growth",
   "fund_slug": "hdfc-gold-etf-fund-of-fund-direct-plan-growth",
   "source_url": "https://groww.in/mutual-funds/hdfc-gold-etf-fund-of-fund-direct-plan-growth",
-  "scraped_at": "2027-01-01T13:28:32.753979",
+  "scraped_at": "2027-01-02T12:00:44.351262",
   "isin": "INF179K01VX0",
   "scheme_code": "119132",
-  "nav": 38.2198,
-  "nav_date": "31-Dec-2026",
+  "nav": 38.3327,
+  "nav_date": "01-Jan-2027",
   "aum_cr": 10098.54,
   "expense_ratio": "0.2",
   "category": "Commodities",
@@ -22,35 +22,35 @@
   "lock_in": "None",
   "description": "The Scheme seeks to generate capital appreciation by investing in units of HDFC Gold Exchange Traded Fund.",
   "returns_annualised": {
-    "1d": 0.26,
-    "1w": -1.43,
-    "1m": -1.06,
-    "3m": -16.7,
-    "6m": -12.58,
-    "1y": -8.28,
-    "3y": 23.38,
-    "5y": 19.47,
-    "10y": 14.85,
-    "since_inception": 9.24
+    "1d": 0.3,
+    "1w": -1.14,
+    "1m": -0.9,
+    "3m": -16.34,
+    "6m": -11.95,
+    "1y": -8.04,
+    "3y": 23.46,
+    "5y": 19.52,
+    "10y": 14.87,
+    "since_inception": 9.26
   },
   "returns_sip": {
-    "3m": -46.51,
-    "6m": -37.44,
-    "1y": -26.72,
-    "3y": 16.0,
-    "5y": 19.54,
-    "10y": 16.71,
-    "since_inception": 13.82
+    "3m": -45.07,
+    "6m": -36.57,
+    "1y": -26.23,
+    "3y": 16.15,
+    "5y": 19.63,
+    "10y": 16.75,
+    "since_inception": 13.78
   },
   "stats": {
     "risk": "High",
     "risk_rating": null,
-    "sharpe_ratio": 0.89,
+    "sharpe_ratio": 0.86,
     "beta": 0.92,
-    "alpha": 0.09,
-    "standard_deviation": 20.85,
-    "sortino_ratio": 1.37,
-    "mean_return": 24.14,
+    "alpha": 0.06,
+    "standard_deviation": 20.92,
+    "sortino_ratio": 1.35,
+    "mean_return": 23.4,
     "cat_return_1y": -8.2,
     "cat_return_3y": 26.21,
     "cat_return_5y": 20.79,
@@ -190,15 +190,15 @@
     },
     {
       "question": "What kind of returns does HDFC Gold ETF Fund of Fund Direct Plan Growth provide?",
-      "answer": "The HDFC Gold ETF Fund of Fund Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 9.24% since its inception."
+      "answer": "The HDFC Gold ETF Fund of Fund Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 9.26% since its inception."
     },
     {
       "question": "How much expense ratio is charged by HDFC Gold ETF Fund of Fund Direct Plan Growth?",
-      "answer": "The term Expense Ratio used for HDFC Gold ETF Fund of Fund Direct Plan Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth is 0.20% as of 01 Jan 2027..."
+      "answer": "The term Expense Ratio used for HDFC Gold ETF Fund of Fund Direct Plan Growth or any other mutual fund is the annual charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth is 0.20% as of 02 Jan 2027..."
     },
     {
       "question": "What is the AUM of HDFC Gold ETF Fund of Fund Direct Plan Growth?",
-      "answer": "The AUM, short for Assets Under Management of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹10,098.54Cr as of 01 Jan 2027."
+      "answer": "The AUM, short for Assets Under Management of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹10,098.54Cr as of 02 Jan 2027."
     },
     {
       "question": "How to Redeem HDFC Gold ETF Fund of Fund Direct Plan Growth?",
@@ -210,7 +210,7 @@
     },
     {
       "question": "What is the NAV of HDFC Gold ETF Fund of Fund Direct Plan Growth?",
-      "answer": "The NAV of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹38.22 as of 31 Dec 2026."
+      "answer": "The NAV of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹38.33 as of 01 Jan 2027."
     },
     {
       "question": "What is the PE and PB ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth?",
